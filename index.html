@@ -8,16 +8,12 @@
 <title>MDE eKAYAK RACE</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#071b25;color:#e1f0f3}
-body{margin:0;min-height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto}
-iframe{display:block;width:100%;height:100%;min-height:0;border:0;background:#0b2633}
-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding:5px max(12px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));font-size:12px}
-.footer-links{display:flex;flex-wrap:wrap;gap:4px 16px}
-a{color:#a5e9f5}a:focus-visible{outline:2px solid #a5e9f5;outline-offset:2px}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+iframe{display:block;width:100%;height:100vh;height:100dvh;border:0;background:#0b2633}
 </style>
 </head>
 <body>
 <iframe title="MDE eKAYAK RACE live game" id="game" src="https://labuan-dragon-dash-regatta.apengtakahashi.chatgpt.site/pages-play" allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"></iframe>
-<footer><span>MDE eKAYAK RACE · maidaesports.my</span><nav class="footer-links" aria-label="Game links"><a id="direct" href="https://labuan-dragon-dash-regatta.apengtakahashi.chatgpt.site/" target="_blank" rel="noopener noreferrer">Open game directly</a><a id="architecture-trial" href="https://labuan-dragon-dash-regatta.apengtakahashi.chatgpt.site/visitor?architecture=trial" target="_blank" rel="noopener noreferrer">3D Building Preview</a></nav></footer>
 <script>
 const host='https://labuan-dragon-dash-regatta.apengtakahashi.chatgpt.site';
 const source=new URL(location.href);
@@ -28,9 +24,6 @@ for(const key of ['join','name','observe','camera']){
 }
 const invite=new URLSearchParams(source.hash.slice(1)).get('invite');
 if(/^[0-9a-f]{24}$/i.test(invite||''))race.hash=new URLSearchParams({invite});
-const direct=new URL(race);
-direct.pathname='/';
-document.getElementById('direct').href=direct.href;
 const game=document.getElementById('game');
 if(game.src!==race.href)game.src=race.href;
 </script>
