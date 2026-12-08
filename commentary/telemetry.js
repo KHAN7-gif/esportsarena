@@ -1,7 +1,7 @@
 // V8: adapter for authoritative, ordered race snapshots. No live connection is assumed.
 export class RaceTelemetryBridge {
  constructor(engine){this.engine=engine;this.reset();}
- reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;this.environment={};this.leaderHistory=[];this.storyEvents=new Set();}
+ reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;this.environment={};this.leaderHistory=[];this.storyEvents=new Set();this.battleHistory=new Map();this.previousLeader=null;}
  begin(raceId){if(!raceId||this.raceId!==null||!this.engine.beginRace())return false;this.reset();this.raceId=raceId;this.engine.setPhase('START');this.engine.emit('START');return true;}
  ingest(s){
  if(!s||this.raceId===null||s.raceId!==this.raceId||!Number.isSafeInteger(s.sequence)||s.sequence<=this.sequence||!Array.isArray(s.players))return false;
@@ -15,6 +15,11 @@ export class RaceTelemetryBridge {
  if(env.weatherMode==='rain'&&this.environment.weatherMode!=='rain')emit('RAIN_MODE',{},{weatherMode:'rain'});
  if(env.timeMode==='night'&&env.fireworksActive===true&&this.environment.fireworksActive!==true)emit('FIREWORKS_START',{},{timeMode:'night',fireworksActive:true});
  this.environment={...env};
+ const racing=valid.filter(p=>p.status==='racing'&&Number.isFinite(p.remainingM)&&p.remainingM>=0&&Number.isFinite(p.speedKmh)&&p.speedKmh>=0).sort((a,b)=>a.rank-b.rank);
+ const battle=(event,a,b,extra={})=>{const key=event+':'+a.id+':'+b.id;const last=this.battleHistory.get(key);if(last!==undefined&&s.sequence-last<3)return;const gap=Math.abs(a.remainingM-b.remainingM);const intensity=gap<=1?5:gap<=3?4:3;if(emit(event,{player:name(a),opponent:name(b),gap:Math.round(gap*10)/10,...extra},{measuredData:true,intensity}))this.battleHistory.set(key,s.sequence);};
+ for(let i=0;i<racing.length-1;i++){const a=racing[i],b=racing[i+1];if(b.rank!==a.rank+1||a.remainingM>b.remainingM)continue;const gap=b.remainingM-a.remainingM;if(gap>5)continue;const oldA=this.players.get(a.id),oldB=this.players.get(b.id);if(a.rank===1&&a.remainingM<=100&&s.phase==='FINAL_SPRINT')battle('FINAL_DUEL',a,b);else if(a.rank===1&&racing[2]?.rank===3&&racing[2].remainingM>=b.remainingM&&racing[2].remainingM-a.remainingM<=5)battle('THREE_WAY_BATTLE',a,b,{third:name(racing[2])});else if(a.rank===1&&oldA?.remainingM!=null&&oldB?.remainingM!=null&&oldB.remainingM-oldA.remainingM>gap+1&&b.speedKmh>a.speedKmh)battle('LEAD_UNDER_PRESSURE',a,b);else battle(a.rank===1?'LEAD_BATTLE':'POSITION_BATTLE',a,b);}
+ if(leader&&this.leader&&leader.id!==this.leader&&leader.id===this.previousLeader){const old= racing.find(p=>p.id===this.leader);if(old&&racing.includes(leader)&&Math.abs(old.remainingM-leader.remainingM)<=5)battle('COUNTER_OVERTAKE',leader,old);}
+ if(leader&&this.leader&&leader.id!==this.leader)this.previousLeader=this.leader;
  if(leader&&this.leader&&this.leader!==leader.id)emit('LEADER_CHANGED',{player:name(leader)});
  if(leader&&this.leader!==leader.id){if(this.leaderHistory.includes(leader.id))emit('LEAD_REGAINED',{player:name(leader)},{measuredData:true});this.leaderHistory.push(leader.id);this.leader=leader.id;}
  for(const p of valid){
@@ -28,7 +33,7 @@ export class RaceTelemetryBridge {
  if(prev&&Number.isFinite(p.speedKmh)&&p.speedKmh>=0&&p.speedKmh>prev.bestSpeed+.05)emit('SPEED_RECORD',{player,speed:Math.round(p.speedKmh*10)/10});
  const bestSpeed=Math.max(prev?.bestSpeed??0,Number.isFinite(p.speedKmh)&&p.speedKmh>=0?p.speedKmh:0);
  if(p.status==='finished'&&p.finishConfirmed===true&&!this.finished.has(p.id)){this.finished.add(p.id);emit('FINISH',{player});}
- this.players.set(p.id,{name:player,rank:p.rank,initialRank,worstRank,bestRank,bestSpeed,positionsGained:initialRank-p.rank,finished:this.finished.has(p.id)});
+ this.players.set(p.id,{name:player,remainingM:Number.isFinite(p.remainingM)&&p.remainingM>=0?p.remainingM:null,rank:p.rank,initialRank,worstRank,bestRank,bestSpeed,positionsGained:initialRank-p.rank,finished:this.finished.has(p.id)});
  }
  if(leader&&Number.isFinite(leader.remainingM)&&leader.remainingM>=0){
  for(const n of [200,100,50])if(leader.remainingM<=n&&!this.thresholds.has(n)){this.thresholds.add(n);if(leader.remainingM>n/2)emit('DISTANCE_REMAINING',{distance:Math.round(leader.remainingM)});}
