@@ -1,15 +1,20 @@
 // V8: adapter for authoritative, ordered race snapshots. No live connection is assumed.
 export class RaceTelemetryBridge {
  constructor(engine){this.engine=engine;this.reset();}
- reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;}
- begin(raceId){if(!raceId||this.raceId!==null||!this.engine.beginRace())return false;this.reset();this.raceId=raceId;this.engine.emit('START');return true;}
+ reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;this.environment={};}
+ begin(raceId){if(!raceId||this.raceId!==null||!this.engine.beginRace())return false;this.reset();this.raceId=raceId;this.engine.setPhase('START');this.engine.emit('START');return true;}
  ingest(s){
  if(!s||this.raceId===null||s.raceId!==this.raceId||!Number.isSafeInteger(s.sequence)||s.sequence<=this.sequence||!Array.isArray(s.players))return false;
  const valid=s.players.filter(p=>p&&typeof p.id==='string'&&Number.isInteger(p.rank)&&p.rank>0&&p.rank<=7);
  if(new Set(valid.map(p=>p.id)).size!==valid.length||new Set(valid.map(p=>p.rank)).size!==valid.length)return false;
- this.sequence=s.sequence;const name=p=>String(p.name||('Kayak '+(p.kayakNumber||p.id)));
+ this.sequence=s.sequence;if(s.phase!==undefined)this.engine.setPhase(s.phase);const name=p=>String(p.name||('Kayak '+(p.kayakNumber||p.id)));
  const emit=(e,f,m)=>this.engine.emit(e,f,m);
  const leader=valid.find(p=>p.rank===1);
+ const env=s.environment||{};const modeEvents={morning:'MORNING_MODE',afternoon:'AFTERNOON_MODE',night:'NIGHT_MODE'};
+ if(modeEvents[env.timeMode]&&env.timeMode!==this.environment.timeMode)emit(modeEvents[env.timeMode],{},{timeMode:env.timeMode});
+ if(env.weatherMode==='rain'&&this.environment.weatherMode!=='rain')emit('RAIN_MODE',{},{weatherMode:'rain'});
+ if(env.timeMode==='night'&&env.fireworksActive===true&&this.environment.fireworksActive!==true)emit('FIREWORKS_START',{},{timeMode:'night',fireworksActive:true});
+ this.environment={...env};
  if(leader&&this.leader&&this.leader!==leader.id)emit('LEADER_CHANGED',{player:name(leader)});
  if(leader)this.leader=leader.id;
  for(const p of valid){
@@ -27,7 +32,7 @@ export class RaceTelemetryBridge {
  for(const n of [200,100,50])if(leader.remainingM<=n&&!this.thresholds.has(n)){this.thresholds.add(n);if(leader.remainingM>n/2)emit('DISTANCE_REMAINING',{distance:Math.round(leader.remainingM)});}
  }
  if(s.location?.verified===true&&typeof s.location.name==='string'&&this.engine.db.locations.some(l=>l.verified===true&&l.name===s.location.name))emit('LOCATION_PASS',{location:s.location.name},{verifiedLocation:true});
- if(s.officialWinnerId&&!this.winner){const p=valid.find(x=>x.id===s.officialWinnerId&&x.finishConfirmed===true&&x.status==='finished');if(p){this.winner=p.id;emit('WINNER',{player:name(p)},{officialWinner:true});}}
+ if(s.officialWinnerId&&!this.winner){const p=valid.find(x=>x.id===s.officialWinnerId&&x.finishConfirmed===true&&x.status==='finished');if(p){this.winner=p.id;this.engine.setPhase('FINISH');emit('WINNER',{player:name(p)},{officialWinner:true});}}
  if(s.status==='complete'&&this.winner&&!this.summary){this.summary=true;emit('SUMMARY');}
  return true;
  }
