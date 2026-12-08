@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -204,6 +204,62 @@
     "PLAYER_WINNER_REPRESENTATION": {
       "EN": "And we have a winner! {player}, representing {representation}, takes the victory!",
       "BM": "Dan inilah juara kita! {player}, mewakili {representation}, meraih kemenangan!"
+    },
+    "COUNTDOWN": {
+      "EN": "The race begins in {seconds} seconds.",
+      "BM": "Perlumbaan bermula dalam {seconds} saat."
+    },
+    "LEADER_CHANGED": {
+      "EN": "We have a new leader! {player} moves into first place!",
+      "BM": "Pendahulu baharu! {player} kini di tempat pertama!"
+    },
+    "CLOSE_BATTLE": {
+      "EN": "Just {gap} metres separate the paddlers!",
+      "BM": "Hanya {gap} meter memisahkan para pengayuh!"
+    },
+    "HALFWAY": {
+      "EN": "We have reached the halfway point.",
+      "BM": "Perlumbaan sudah mencapai separuh jarak."
+    },
+    "DISTANCE_REMAINING": {
+      "EN": "Only {distance} metres remaining!",
+      "BM": "Hanya {distance} meter lagi!"
+    },
+    "SPEED_RECORD": {
+      "EN": "A new personal speed record for {player}: {speed} kilometres per hour!",
+      "BM": "Rekod kelajuan peribadi baharu untuk {player}: {speed} kilometer sejam!"
+    },
+    "FINISH": {
+      "EN": "{player} crosses the finish line!",
+      "BM": "{player} melepasi garisan penamat!"
+    },
+    "WEATHER": {
+      "EN": "Today's race conditions: {weather}.",
+      "BM": "Keadaan cuaca perlumbaan: {weather}."
+    },
+    "LOCATION_PASS": {
+      "EN": "The paddlers are passing {location}.",
+      "BM": "Para pengayuh sedang melepasi {location}."
+    },
+    "LOCATION_VISIBLE": {
+      "EN": "Here we can see {location}.",
+      "BM": "Di sini kita dapat melihat {location}."
+    },
+    "SPEED_RECOVERY": {
+      "EN": "{player} is picking up speed again.",
+      "BM": "{player} kembali memecut."
+    },
+    "EXTENDING_LEAD": {
+      "EN": "{player} is extending the lead.",
+      "BM": "{player} semakin melebarkan kelebihan."
+    },
+    "CLOSING_GAP": {
+      "EN": "{player} is closing the gap.",
+      "BM": "{player} semakin merapatkan jurang."
+    },
+    "PHOTO_FINISH": {
+      "EN": "An incredibly close finish! We await the official result.",
+      "BM": "Penamat yang amat sengit! Kita menantikan keputusan rasmi."
     }
   },
   "countries": [
@@ -1527,5 +1583,52 @@
     },
     "representationRule": "Resolve state and country names in locked commentary language; for MY use selected state or federal territory plus Malaysia; otherwise country only.",
     "missingIdentityPolicy": "Use kayak number if name missing; omit representation or use neutral wording when unknown."
+  },
+  "commentaryPolicy": {
+    "languageLock": "from introduction until summary ends",
+    "missingVoice": "text-only",
+    "minimumGapSeconds": 3,
+    "defaultEventCooldownSeconds": 12,
+    "locationCooldownSeconds": 60,
+    "requireVerifiedLocation": true,
+    "requireOfficialWinner": true,
+    "requireMeasuredSpeed": true,
+    "missingTemplateFields": "skip",
+    "queueLimit": 3,
+    "discardStaleEventsAfterSeconds": 8,
+    "priority": {
+      "WINNER": 100,
+      "PLAYER_WINNER_REPRESENTATION": 100,
+      "FINISH": 90,
+      "START": 90,
+      "LEADER_CHANGED": 80,
+      "SPEED_RECORD": 75,
+      "OVERTAKE": 70,
+      "LOCATION": 30
+    },
+    "audio": {
+      "enabledByDefault": false,
+      "volume": 0.85,
+      "duckMusicWhileSpeaking": true
+    },
+    "units": {
+      "speed": "km/h",
+      "distance": "m"
+    },
+    "pronunciationOverrides": {}
+  },
+  "weatherLabels": {
+    "clear": {
+      "EN": "clear skies",
+      "BM": "cerah"
+    },
+    "cloudy": {
+      "EN": "cloudy skies",
+      "BM": "mendung"
+    },
+    "rain": {
+      "EN": "rain",
+      "BM": "hujan"
+    }
   }
 }
