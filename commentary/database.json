@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -184,6 +184,1348 @@
     "SUMMARY": {
       "EN": "What a race here in Labuan!",
       "BM": "Sungguh hebat perlumbaan di Labuan!"
+    },
+    "PLAYER_INTRODUCTION": {
+      "EN": "Introducing {player}, representing {representation}.",
+      "BM": "Memperkenalkan {player}, mewakili {representation}."
+    },
+    "PLAYER_ID": {
+      "EN": "Kayak number {kayak_number}, {player}, is ready.",
+      "BM": "Kayak nombor {kayak_number}, {player}, sudah bersedia."
+    },
+    "PLAYER_ACCELERATION": {
+      "EN": "{player} is picking up speed. Look at {possessive} paddling rhythm!",
+      "BM": "{player} semakin memecut. Lihat rentak kayuhan beliau!"
+    },
+    "PLAYER_OVERTAKE_IDENTITY": {
+      "EN": "What a move from {player}! {subject_capitalized} is moving up the field!",
+      "BM": "Pintasan hebat daripada {player}! Kini beliau semakin memperbaiki kedudukan!"
+    },
+    "PLAYER_WINNER_REPRESENTATION": {
+      "EN": "And we have a winner! {player}, representing {representation}, takes the victory!",
+      "BM": "Dan inilah juara kita! {player}, mewakili {representation}, meraih kemenangan!"
     }
+  },
+  "countries": [
+    {
+      "code": "AF",
+      "EN": "Afghanistan",
+      "BM": "Afghanistan",
+      "flag": "🇦🇫"
+    },
+    {
+      "code": "AL",
+      "EN": "Albania",
+      "BM": "Albania",
+      "flag": "🇦🇱"
+    },
+    {
+      "code": "DZ",
+      "EN": "Algeria",
+      "BM": "Algeria",
+      "flag": "🇩🇿"
+    },
+    {
+      "code": "AD",
+      "EN": "Andorra",
+      "BM": "Andorra",
+      "flag": "🇦🇩"
+    },
+    {
+      "code": "AO",
+      "EN": "Angola",
+      "BM": "Angola",
+      "flag": "🇦🇴"
+    },
+    {
+      "code": "AG",
+      "EN": "Antigua & Barbuda",
+      "BM": "Antigua dan Barbuda",
+      "flag": "🇦🇬"
+    },
+    {
+      "code": "AR",
+      "EN": "Argentina",
+      "BM": "Argentina",
+      "flag": "🇦🇷"
+    },
+    {
+      "code": "AM",
+      "EN": "Armenia",
+      "BM": "Armenia",
+      "flag": "🇦🇲"
+    },
+    {
+      "code": "AU",
+      "EN": "Australia",
+      "BM": "Australia",
+      "flag": "🇦🇺"
+    },
+    {
+      "code": "AT",
+      "EN": "Austria",
+      "BM": "Austria",
+      "flag": "🇦🇹"
+    },
+    {
+      "code": "AZ",
+      "EN": "Azerbaijan",
+      "BM": "Azerbaijan",
+      "flag": "🇦🇿"
+    },
+    {
+      "code": "BS",
+      "EN": "Bahamas",
+      "BM": "Bahamas",
+      "flag": "🇧🇸"
+    },
+    {
+      "code": "BH",
+      "EN": "Bahrain",
+      "BM": "Bahrain",
+      "flag": "🇧🇭"
+    },
+    {
+      "code": "BD",
+      "EN": "Bangladesh",
+      "BM": "Bangladesh",
+      "flag": "🇧🇩"
+    },
+    {
+      "code": "BB",
+      "EN": "Barbados",
+      "BM": "Barbados",
+      "flag": "🇧🇧"
+    },
+    {
+      "code": "BY",
+      "EN": "Belarus",
+      "BM": "Belarus",
+      "flag": "🇧🇾"
+    },
+    {
+      "code": "BE",
+      "EN": "Belgium",
+      "BM": "Belgium",
+      "flag": "🇧🇪"
+    },
+    {
+      "code": "BZ",
+      "EN": "Belize",
+      "BM": "Belize",
+      "flag": "🇧🇿"
+    },
+    {
+      "code": "BJ",
+      "EN": "Benin",
+      "BM": "Benin",
+      "flag": "🇧🇯"
+    },
+    {
+      "code": "BT",
+      "EN": "Bhutan",
+      "BM": "Bhutan",
+      "flag": "🇧🇹"
+    },
+    {
+      "code": "BO",
+      "EN": "Bolivia",
+      "BM": "Bolivia",
+      "flag": "🇧🇴"
+    },
+    {
+      "code": "BA",
+      "EN": "Bosnia & Herzegovina",
+      "BM": "Bosnia dan Herzegovina",
+      "flag": "🇧🇦"
+    },
+    {
+      "code": "BW",
+      "EN": "Botswana",
+      "BM": "Botswana",
+      "flag": "🇧🇼"
+    },
+    {
+      "code": "BR",
+      "EN": "Brazil",
+      "BM": "Brazil",
+      "flag": "🇧🇷"
+    },
+    {
+      "code": "BN",
+      "EN": "Brunei",
+      "BM": "Brunei",
+      "flag": "🇧🇳"
+    },
+    {
+      "code": "BG",
+      "EN": "Bulgaria",
+      "BM": "Bulgaria",
+      "flag": "🇧🇬"
+    },
+    {
+      "code": "BF",
+      "EN": "Burkina Faso",
+      "BM": "Burkina Faso",
+      "flag": "🇧🇫"
+    },
+    {
+      "code": "BI",
+      "EN": "Burundi",
+      "BM": "Burundi",
+      "flag": "🇧🇮"
+    },
+    {
+      "code": "CV",
+      "EN": "Cape Verde",
+      "BM": "Cape Verde",
+      "flag": "🇨🇻"
+    },
+    {
+      "code": "KH",
+      "EN": "Cambodia",
+      "BM": "Kemboja",
+      "flag": "🇰🇭"
+    },
+    {
+      "code": "CM",
+      "EN": "Cameroon",
+      "BM": "Cameroon",
+      "flag": "🇨🇲"
+    },
+    {
+      "code": "CA",
+      "EN": "Canada",
+      "BM": "Kanada",
+      "flag": "🇨🇦"
+    },
+    {
+      "code": "CF",
+      "EN": "Central African Republic",
+      "BM": "Republik Afrika Tengah",
+      "flag": "🇨🇫"
+    },
+    {
+      "code": "TD",
+      "EN": "Chad",
+      "BM": "Chad",
+      "flag": "🇹🇩"
+    },
+    {
+      "code": "CL",
+      "EN": "Chile",
+      "BM": "Chile",
+      "flag": "🇨🇱"
+    },
+    {
+      "code": "CN",
+      "EN": "China",
+      "BM": "China",
+      "flag": "🇨🇳"
+    },
+    {
+      "code": "CO",
+      "EN": "Colombia",
+      "BM": "Colombia",
+      "flag": "🇨🇴"
+    },
+    {
+      "code": "KM",
+      "EN": "Comoros",
+      "BM": "Comoros",
+      "flag": "🇰🇲"
+    },
+    {
+      "code": "CG",
+      "EN": "Congo - Brazzaville",
+      "BM": "Congo - Brazzaville",
+      "flag": "🇨🇬"
+    },
+    {
+      "code": "CD",
+      "EN": "Congo - Kinshasa",
+      "BM": "Congo - Kinshasa",
+      "flag": "🇨🇩"
+    },
+    {
+      "code": "CR",
+      "EN": "Costa Rica",
+      "BM": "Costa Rica",
+      "flag": "🇨🇷"
+    },
+    {
+      "code": "CI",
+      "EN": "Côte d’Ivoire",
+      "BM": "Cote d’Ivoire",
+      "flag": "🇨🇮"
+    },
+    {
+      "code": "HR",
+      "EN": "Croatia",
+      "BM": "Croatia",
+      "flag": "🇭🇷"
+    },
+    {
+      "code": "CU",
+      "EN": "Cuba",
+      "BM": "Cuba",
+      "flag": "🇨🇺"
+    },
+    {
+      "code": "CY",
+      "EN": "Cyprus",
+      "BM": "Cyprus",
+      "flag": "🇨🇾"
+    },
+    {
+      "code": "CZ",
+      "EN": "Czechia",
+      "BM": "Czechia",
+      "flag": "🇨🇿"
+    },
+    {
+      "code": "DK",
+      "EN": "Denmark",
+      "BM": "Denmark",
+      "flag": "🇩🇰"
+    },
+    {
+      "code": "DJ",
+      "EN": "Djibouti",
+      "BM": "Djibouti",
+      "flag": "🇩🇯"
+    },
+    {
+      "code": "DM",
+      "EN": "Dominica",
+      "BM": "Dominica",
+      "flag": "🇩🇲"
+    },
+    {
+      "code": "DO",
+      "EN": "Dominican Republic",
+      "BM": "Republik Dominica",
+      "flag": "🇩🇴"
+    },
+    {
+      "code": "EC",
+      "EN": "Ecuador",
+      "BM": "Ecuador",
+      "flag": "🇪🇨"
+    },
+    {
+      "code": "EG",
+      "EN": "Egypt",
+      "BM": "Mesir",
+      "flag": "🇪🇬"
+    },
+    {
+      "code": "SV",
+      "EN": "El Salvador",
+      "BM": "El Salvador",
+      "flag": "🇸🇻"
+    },
+    {
+      "code": "GQ",
+      "EN": "Equatorial Guinea",
+      "BM": "Guinea Khatulistiwa",
+      "flag": "🇬🇶"
+    },
+    {
+      "code": "ER",
+      "EN": "Eritrea",
+      "BM": "Eritrea",
+      "flag": "🇪🇷"
+    },
+    {
+      "code": "EE",
+      "EN": "Estonia",
+      "BM": "Estonia",
+      "flag": "🇪🇪"
+    },
+    {
+      "code": "SZ",
+      "EN": "Eswatini",
+      "BM": "Eswatini",
+      "flag": "🇸🇿"
+    },
+    {
+      "code": "ET",
+      "EN": "Ethiopia",
+      "BM": "Ethiopia",
+      "flag": "🇪🇹"
+    },
+    {
+      "code": "FJ",
+      "EN": "Fiji",
+      "BM": "Fiji",
+      "flag": "🇫🇯"
+    },
+    {
+      "code": "FI",
+      "EN": "Finland",
+      "BM": "Finland",
+      "flag": "🇫🇮"
+    },
+    {
+      "code": "FR",
+      "EN": "France",
+      "BM": "Perancis",
+      "flag": "🇫🇷"
+    },
+    {
+      "code": "GA",
+      "EN": "Gabon",
+      "BM": "Gabon",
+      "flag": "🇬🇦"
+    },
+    {
+      "code": "GM",
+      "EN": "Gambia",
+      "BM": "Gambia",
+      "flag": "🇬🇲"
+    },
+    {
+      "code": "GE",
+      "EN": "Georgia",
+      "BM": "Georgia",
+      "flag": "🇬🇪"
+    },
+    {
+      "code": "DE",
+      "EN": "Germany",
+      "BM": "Jerman",
+      "flag": "🇩🇪"
+    },
+    {
+      "code": "GH",
+      "EN": "Ghana",
+      "BM": "Ghana",
+      "flag": "🇬🇭"
+    },
+    {
+      "code": "GR",
+      "EN": "Greece",
+      "BM": "Greece",
+      "flag": "🇬🇷"
+    },
+    {
+      "code": "GD",
+      "EN": "Grenada",
+      "BM": "Grenada",
+      "flag": "🇬🇩"
+    },
+    {
+      "code": "GT",
+      "EN": "Guatemala",
+      "BM": "Guatemala",
+      "flag": "🇬🇹"
+    },
+    {
+      "code": "GN",
+      "EN": "Guinea",
+      "BM": "Guinea",
+      "flag": "🇬🇳"
+    },
+    {
+      "code": "GW",
+      "EN": "Guinea-Bissau",
+      "BM": "Guinea Bissau",
+      "flag": "🇬🇼"
+    },
+    {
+      "code": "GY",
+      "EN": "Guyana",
+      "BM": "Guyana",
+      "flag": "🇬🇾"
+    },
+    {
+      "code": "HT",
+      "EN": "Haiti",
+      "BM": "Haiti",
+      "flag": "🇭🇹"
+    },
+    {
+      "code": "HN",
+      "EN": "Honduras",
+      "BM": "Honduras",
+      "flag": "🇭🇳"
+    },
+    {
+      "code": "HU",
+      "EN": "Hungary",
+      "BM": "Hungary",
+      "flag": "🇭🇺"
+    },
+    {
+      "code": "IS",
+      "EN": "Iceland",
+      "BM": "Iceland",
+      "flag": "🇮🇸"
+    },
+    {
+      "code": "IN",
+      "EN": "India",
+      "BM": "India",
+      "flag": "🇮🇳"
+    },
+    {
+      "code": "ID",
+      "EN": "Indonesia",
+      "BM": "Indonesia",
+      "flag": "🇮🇩"
+    },
+    {
+      "code": "IR",
+      "EN": "Iran",
+      "BM": "Iran",
+      "flag": "🇮🇷"
+    },
+    {
+      "code": "IQ",
+      "EN": "Iraq",
+      "BM": "Iraq",
+      "flag": "🇮🇶"
+    },
+    {
+      "code": "IE",
+      "EN": "Ireland",
+      "BM": "Ireland",
+      "flag": "🇮🇪"
+    },
+    {
+      "code": "IL",
+      "EN": "Israel",
+      "BM": "Israel",
+      "flag": "🇮🇱"
+    },
+    {
+      "code": "IT",
+      "EN": "Italy",
+      "BM": "Itali",
+      "flag": "🇮🇹"
+    },
+    {
+      "code": "JM",
+      "EN": "Jamaica",
+      "BM": "Jamaica",
+      "flag": "🇯🇲"
+    },
+    {
+      "code": "JP",
+      "EN": "Japan",
+      "BM": "Jepun",
+      "flag": "🇯🇵"
+    },
+    {
+      "code": "JO",
+      "EN": "Jordan",
+      "BM": "Jordan",
+      "flag": "🇯🇴"
+    },
+    {
+      "code": "KZ",
+      "EN": "Kazakhstan",
+      "BM": "Kazakhstan",
+      "flag": "🇰🇿"
+    },
+    {
+      "code": "KE",
+      "EN": "Kenya",
+      "BM": "Kenya",
+      "flag": "🇰🇪"
+    },
+    {
+      "code": "KI",
+      "EN": "Kiribati",
+      "BM": "Kiribati",
+      "flag": "🇰🇮"
+    },
+    {
+      "code": "KP",
+      "EN": "North Korea",
+      "BM": "Korea Utara",
+      "flag": "🇰🇵"
+    },
+    {
+      "code": "KR",
+      "EN": "South Korea",
+      "BM": "Korea Selatan",
+      "flag": "🇰🇷"
+    },
+    {
+      "code": "KW",
+      "EN": "Kuwait",
+      "BM": "Kuwait",
+      "flag": "🇰🇼"
+    },
+    {
+      "code": "KG",
+      "EN": "Kyrgyzstan",
+      "BM": "Kyrgyzstan",
+      "flag": "🇰🇬"
+    },
+    {
+      "code": "LA",
+      "EN": "Laos",
+      "BM": "Laos",
+      "flag": "🇱🇦"
+    },
+    {
+      "code": "LV",
+      "EN": "Latvia",
+      "BM": "Latvia",
+      "flag": "🇱🇻"
+    },
+    {
+      "code": "LB",
+      "EN": "Lebanon",
+      "BM": "Lubnan",
+      "flag": "🇱🇧"
+    },
+    {
+      "code": "LS",
+      "EN": "Lesotho",
+      "BM": "Lesotho",
+      "flag": "🇱🇸"
+    },
+    {
+      "code": "LR",
+      "EN": "Liberia",
+      "BM": "Liberia",
+      "flag": "🇱🇷"
+    },
+    {
+      "code": "LY",
+      "EN": "Libya",
+      "BM": "Libya",
+      "flag": "🇱🇾"
+    },
+    {
+      "code": "LI",
+      "EN": "Liechtenstein",
+      "BM": "Liechtenstein",
+      "flag": "🇱🇮"
+    },
+    {
+      "code": "LT",
+      "EN": "Lithuania",
+      "BM": "Lithuania",
+      "flag": "🇱🇹"
+    },
+    {
+      "code": "LU",
+      "EN": "Luxembourg",
+      "BM": "Luxembourg",
+      "flag": "🇱🇺"
+    },
+    {
+      "code": "MG",
+      "EN": "Madagascar",
+      "BM": "Madagaskar",
+      "flag": "🇲🇬"
+    },
+    {
+      "code": "MW",
+      "EN": "Malawi",
+      "BM": "Malawi",
+      "flag": "🇲🇼"
+    },
+    {
+      "code": "MY",
+      "EN": "Malaysia",
+      "BM": "Malaysia",
+      "flag": "🇲🇾"
+    },
+    {
+      "code": "MV",
+      "EN": "Maldives",
+      "BM": "Maldives",
+      "flag": "🇲🇻"
+    },
+    {
+      "code": "ML",
+      "EN": "Mali",
+      "BM": "Mali",
+      "flag": "🇲🇱"
+    },
+    {
+      "code": "MT",
+      "EN": "Malta",
+      "BM": "Malta",
+      "flag": "🇲🇹"
+    },
+    {
+      "code": "MH",
+      "EN": "Marshall Islands",
+      "BM": "Kepulauan Marshall",
+      "flag": "🇲🇭"
+    },
+    {
+      "code": "MR",
+      "EN": "Mauritania",
+      "BM": "Mauritania",
+      "flag": "🇲🇷"
+    },
+    {
+      "code": "MU",
+      "EN": "Mauritius",
+      "BM": "Mauritius",
+      "flag": "🇲🇺"
+    },
+    {
+      "code": "MX",
+      "EN": "Mexico",
+      "BM": "Mexico",
+      "flag": "🇲🇽"
+    },
+    {
+      "code": "FM",
+      "EN": "Micronesia",
+      "BM": "Micronesia",
+      "flag": "🇫🇲"
+    },
+    {
+      "code": "MD",
+      "EN": "Moldova",
+      "BM": "Moldova",
+      "flag": "🇲🇩"
+    },
+    {
+      "code": "MC",
+      "EN": "Monaco",
+      "BM": "Monaco",
+      "flag": "🇲🇨"
+    },
+    {
+      "code": "MN",
+      "EN": "Mongolia",
+      "BM": "Mongolia",
+      "flag": "🇲🇳"
+    },
+    {
+      "code": "ME",
+      "EN": "Montenegro",
+      "BM": "Montenegro",
+      "flag": "🇲🇪"
+    },
+    {
+      "code": "MA",
+      "EN": "Morocco",
+      "BM": "Maghribi",
+      "flag": "🇲🇦"
+    },
+    {
+      "code": "MZ",
+      "EN": "Mozambique",
+      "BM": "Mozambique",
+      "flag": "🇲🇿"
+    },
+    {
+      "code": "MM",
+      "EN": "Myanmar (Burma)",
+      "BM": "Myanmar (Burma)",
+      "flag": "🇲🇲"
+    },
+    {
+      "code": "NA",
+      "EN": "Namibia",
+      "BM": "Namibia",
+      "flag": "🇳🇦"
+    },
+    {
+      "code": "NR",
+      "EN": "Nauru",
+      "BM": "Nauru",
+      "flag": "🇳🇷"
+    },
+    {
+      "code": "NP",
+      "EN": "Nepal",
+      "BM": "Nepal",
+      "flag": "🇳🇵"
+    },
+    {
+      "code": "NL",
+      "EN": "Netherlands",
+      "BM": "Belanda",
+      "flag": "🇳🇱"
+    },
+    {
+      "code": "NZ",
+      "EN": "New Zealand",
+      "BM": "New Zealand",
+      "flag": "🇳🇿"
+    },
+    {
+      "code": "NI",
+      "EN": "Nicaragua",
+      "BM": "Nicaragua",
+      "flag": "🇳🇮"
+    },
+    {
+      "code": "NE",
+      "EN": "Niger",
+      "BM": "Niger",
+      "flag": "🇳🇪"
+    },
+    {
+      "code": "NG",
+      "EN": "Nigeria",
+      "BM": "Nigeria",
+      "flag": "🇳🇬"
+    },
+    {
+      "code": "MK",
+      "EN": "North Macedonia",
+      "BM": "Macedonia Utara",
+      "flag": "🇲🇰"
+    },
+    {
+      "code": "NO",
+      "EN": "Norway",
+      "BM": "Norway",
+      "flag": "🇳🇴"
+    },
+    {
+      "code": "OM",
+      "EN": "Oman",
+      "BM": "Oman",
+      "flag": "🇴🇲"
+    },
+    {
+      "code": "PK",
+      "EN": "Pakistan",
+      "BM": "Pakistan",
+      "flag": "🇵🇰"
+    },
+    {
+      "code": "PW",
+      "EN": "Palau",
+      "BM": "Palau",
+      "flag": "🇵🇼"
+    },
+    {
+      "code": "PS",
+      "EN": "Palestine",
+      "BM": "Palestin",
+      "flag": "🇵🇸"
+    },
+    {
+      "code": "PA",
+      "EN": "Panama",
+      "BM": "Panama",
+      "flag": "🇵🇦"
+    },
+    {
+      "code": "PG",
+      "EN": "Papua New Guinea",
+      "BM": "Papua New Guinea",
+      "flag": "🇵🇬"
+    },
+    {
+      "code": "PY",
+      "EN": "Paraguay",
+      "BM": "Paraguay",
+      "flag": "🇵🇾"
+    },
+    {
+      "code": "PE",
+      "EN": "Peru",
+      "BM": "Peru",
+      "flag": "🇵🇪"
+    },
+    {
+      "code": "PH",
+      "EN": "Philippines",
+      "BM": "Filipina",
+      "flag": "🇵🇭"
+    },
+    {
+      "code": "PL",
+      "EN": "Poland",
+      "BM": "Poland",
+      "flag": "🇵🇱"
+    },
+    {
+      "code": "PT",
+      "EN": "Portugal",
+      "BM": "Portugal",
+      "flag": "🇵🇹"
+    },
+    {
+      "code": "QA",
+      "EN": "Qatar",
+      "BM": "Qatar",
+      "flag": "🇶🇦"
+    },
+    {
+      "code": "RO",
+      "EN": "Romania",
+      "BM": "Romania",
+      "flag": "🇷🇴"
+    },
+    {
+      "code": "RU",
+      "EN": "Russia",
+      "BM": "Rusia",
+      "flag": "🇷🇺"
+    },
+    {
+      "code": "RW",
+      "EN": "Rwanda",
+      "BM": "Rwanda",
+      "flag": "🇷🇼"
+    },
+    {
+      "code": "KN",
+      "EN": "St Kitts & Nevis",
+      "BM": "Saint Kitts dan Nevis",
+      "flag": "🇰🇳"
+    },
+    {
+      "code": "LC",
+      "EN": "St Lucia",
+      "BM": "Saint Lucia",
+      "flag": "🇱🇨"
+    },
+    {
+      "code": "VC",
+      "EN": "St Vincent & the Grenadines",
+      "BM": "Saint Vincent dan Grenadines",
+      "flag": "🇻🇨"
+    },
+    {
+      "code": "WS",
+      "EN": "Samoa",
+      "BM": "Samoa",
+      "flag": "🇼🇸"
+    },
+    {
+      "code": "SM",
+      "EN": "San Marino",
+      "BM": "San Marino",
+      "flag": "🇸🇲"
+    },
+    {
+      "code": "ST",
+      "EN": "São Tomé & Príncipe",
+      "BM": "Sao Tome dan Principe",
+      "flag": "🇸🇹"
+    },
+    {
+      "code": "SA",
+      "EN": "Saudi Arabia",
+      "BM": "Arab Saudi",
+      "flag": "🇸🇦"
+    },
+    {
+      "code": "SN",
+      "EN": "Senegal",
+      "BM": "Senegal",
+      "flag": "🇸🇳"
+    },
+    {
+      "code": "RS",
+      "EN": "Serbia",
+      "BM": "Serbia",
+      "flag": "🇷🇸"
+    },
+    {
+      "code": "SC",
+      "EN": "Seychelles",
+      "BM": "Seychelles",
+      "flag": "🇸🇨"
+    },
+    {
+      "code": "SL",
+      "EN": "Sierra Leone",
+      "BM": "Sierra Leone",
+      "flag": "🇸🇱"
+    },
+    {
+      "code": "SG",
+      "EN": "Singapore",
+      "BM": "Singapura",
+      "flag": "🇸🇬"
+    },
+    {
+      "code": "SK",
+      "EN": "Slovakia",
+      "BM": "Slovakia",
+      "flag": "🇸🇰"
+    },
+    {
+      "code": "SI",
+      "EN": "Slovenia",
+      "BM": "Slovenia",
+      "flag": "🇸🇮"
+    },
+    {
+      "code": "SB",
+      "EN": "Solomon Islands",
+      "BM": "Kepulauan Solomon",
+      "flag": "🇸🇧"
+    },
+    {
+      "code": "SO",
+      "EN": "Somalia",
+      "BM": "Somalia",
+      "flag": "🇸🇴"
+    },
+    {
+      "code": "ZA",
+      "EN": "South Africa",
+      "BM": "Afrika Selatan",
+      "flag": "🇿🇦"
+    },
+    {
+      "code": "SS",
+      "EN": "South Sudan",
+      "BM": "Sudan Selatan",
+      "flag": "🇸🇸"
+    },
+    {
+      "code": "ES",
+      "EN": "Spain",
+      "BM": "Sepanyol",
+      "flag": "🇪🇸"
+    },
+    {
+      "code": "LK",
+      "EN": "Sri Lanka",
+      "BM": "Sri Lanka",
+      "flag": "🇱🇰"
+    },
+    {
+      "code": "SD",
+      "EN": "Sudan",
+      "BM": "Sudan",
+      "flag": "🇸🇩"
+    },
+    {
+      "code": "SR",
+      "EN": "Suriname",
+      "BM": "Surinam",
+      "flag": "🇸🇷"
+    },
+    {
+      "code": "SE",
+      "EN": "Sweden",
+      "BM": "Sweden",
+      "flag": "🇸🇪"
+    },
+    {
+      "code": "CH",
+      "EN": "Switzerland",
+      "BM": "Switzerland",
+      "flag": "🇨🇭"
+    },
+    {
+      "code": "SY",
+      "EN": "Syria",
+      "BM": "Syria",
+      "flag": "🇸🇾"
+    },
+    {
+      "code": "TJ",
+      "EN": "Tajikistan",
+      "BM": "Tajikistan",
+      "flag": "🇹🇯"
+    },
+    {
+      "code": "TZ",
+      "EN": "Tanzania",
+      "BM": "Tanzania",
+      "flag": "🇹🇿"
+    },
+    {
+      "code": "TH",
+      "EN": "Thailand",
+      "BM": "Thailand",
+      "flag": "🇹🇭"
+    },
+    {
+      "code": "TL",
+      "EN": "Timor-Leste",
+      "BM": "Timor-Leste",
+      "flag": "🇹🇱"
+    },
+    {
+      "code": "TG",
+      "EN": "Togo",
+      "BM": "Togo",
+      "flag": "🇹🇬"
+    },
+    {
+      "code": "TO",
+      "EN": "Tonga",
+      "BM": "Tonga",
+      "flag": "🇹🇴"
+    },
+    {
+      "code": "TT",
+      "EN": "Trinidad & Tobago",
+      "BM": "Trinidad dan Tobago",
+      "flag": "🇹🇹"
+    },
+    {
+      "code": "TN",
+      "EN": "Tunisia",
+      "BM": "Tunisia",
+      "flag": "🇹🇳"
+    },
+    {
+      "code": "TR",
+      "EN": "Türkiye",
+      "BM": "Turkiye",
+      "flag": "🇹🇷"
+    },
+    {
+      "code": "TM",
+      "EN": "Turkmenistan",
+      "BM": "Turkmenistan",
+      "flag": "🇹🇲"
+    },
+    {
+      "code": "TV",
+      "EN": "Tuvalu",
+      "BM": "Tuvalu",
+      "flag": "🇹🇻"
+    },
+    {
+      "code": "UG",
+      "EN": "Uganda",
+      "BM": "Uganda",
+      "flag": "🇺🇬"
+    },
+    {
+      "code": "UA",
+      "EN": "Ukraine",
+      "BM": "Ukraine",
+      "flag": "🇺🇦"
+    },
+    {
+      "code": "AE",
+      "EN": "United Arab Emirates",
+      "BM": "Emiriah Arab Bersatu",
+      "flag": "🇦🇪"
+    },
+    {
+      "code": "GB",
+      "EN": "United Kingdom",
+      "BM": "United Kingdom",
+      "flag": "🇬🇧"
+    },
+    {
+      "code": "US",
+      "EN": "United States",
+      "BM": "Amerika Syarikat",
+      "flag": "🇺🇸"
+    },
+    {
+      "code": "UY",
+      "EN": "Uruguay",
+      "BM": "Uruguay",
+      "flag": "🇺🇾"
+    },
+    {
+      "code": "UZ",
+      "EN": "Uzbekistan",
+      "BM": "Uzbekistan",
+      "flag": "🇺🇿"
+    },
+    {
+      "code": "VU",
+      "EN": "Vanuatu",
+      "BM": "Vanuatu",
+      "flag": "🇻🇺"
+    },
+    {
+      "code": "VA",
+      "EN": "Vatican City",
+      "BM": "Kota Vatican",
+      "flag": "🇻🇦"
+    },
+    {
+      "code": "VE",
+      "EN": "Venezuela",
+      "BM": "Venezuela",
+      "flag": "🇻🇪"
+    },
+    {
+      "code": "VN",
+      "EN": "Vietnam",
+      "BM": "Vietnam",
+      "flag": "🇻🇳"
+    },
+    {
+      "code": "YE",
+      "EN": "Yemen",
+      "BM": "Yaman",
+      "flag": "🇾🇪"
+    },
+    {
+      "code": "ZM",
+      "EN": "Zambia",
+      "BM": "Zambia",
+      "flag": "🇿🇲"
+    },
+    {
+      "code": "ZW",
+      "EN": "Zimbabwe",
+      "BM": "Zimbabwe",
+      "flag": "🇿🇼"
+    }
+  ],
+  "malaysiaStates": [
+    {
+      "code": "MY-01",
+      "EN": "Johor",
+      "BM": "Johor",
+      "type": "state"
+    },
+    {
+      "code": "MY-02",
+      "EN": "Kedah",
+      "BM": "Kedah",
+      "type": "state"
+    },
+    {
+      "code": "MY-03",
+      "EN": "Kelantan",
+      "BM": "Kelantan",
+      "type": "state"
+    },
+    {
+      "code": "MY-04",
+      "EN": "Melaka",
+      "BM": "Melaka",
+      "type": "state"
+    },
+    {
+      "code": "MY-05",
+      "EN": "Negeri Sembilan",
+      "BM": "Negeri Sembilan",
+      "type": "state"
+    },
+    {
+      "code": "MY-06",
+      "EN": "Pahang",
+      "BM": "Pahang",
+      "type": "state"
+    },
+    {
+      "code": "MY-07",
+      "EN": "Penang",
+      "BM": "Pulau Pinang",
+      "type": "state"
+    },
+    {
+      "code": "MY-08",
+      "EN": "Perak",
+      "BM": "Perak",
+      "type": "state"
+    },
+    {
+      "code": "MY-09",
+      "EN": "Perlis",
+      "BM": "Perlis",
+      "type": "state"
+    },
+    {
+      "code": "MY-10",
+      "EN": "Selangor",
+      "BM": "Selangor",
+      "type": "state"
+    },
+    {
+      "code": "MY-11",
+      "EN": "Terengganu",
+      "BM": "Terengganu",
+      "type": "state"
+    },
+    {
+      "code": "MY-12",
+      "EN": "Sabah",
+      "BM": "Sabah",
+      "type": "state"
+    },
+    {
+      "code": "MY-13",
+      "EN": "Sarawak",
+      "BM": "Sarawak",
+      "type": "state"
+    },
+    {
+      "code": "MY-14",
+      "EN": "Kuala Lumpur",
+      "BM": "Kuala Lumpur",
+      "type": "federal_territory"
+    },
+    {
+      "code": "MY-15",
+      "EN": "Labuan",
+      "BM": "Labuan",
+      "type": "federal_territory"
+    },
+    {
+      "code": "MY-16",
+      "EN": "Putrajaya",
+      "BM": "Putrajaya",
+      "type": "federal_territory"
+    }
+  ],
+  "playerIdentity": {
+    "required": [
+      "player_id",
+      "player_name",
+      "gender",
+      "country_code"
+    ],
+    "stateRequiredWhenCountry": "MY",
+    "fields": {
+      "player_id": "string",
+      "player_name": "string",
+      "gender": [
+        "male",
+        "female"
+      ],
+      "country_code": "ISO 3166-1 alpha-2",
+      "state_code": "ISO 3166-2 MY or null",
+      "kayak_number": "integer 1-7"
+    },
+    "pronouns": {
+      "male": {
+        "EN": {
+          "subject": "he",
+          "object": "him",
+          "possessive": "his",
+          "reflexive": "himself"
+        },
+        "BM": {
+          "subject": "beliau",
+          "object": "beliau",
+          "possessive": "beliau",
+          "reflexive": "dirinya"
+        }
+      },
+      "female": {
+        "EN": {
+          "subject": "she",
+          "object": "her",
+          "possessive": "her",
+          "reflexive": "herself"
+        },
+        "BM": {
+          "subject": "beliau",
+          "object": "beliau",
+          "possessive": "beliau",
+          "reflexive": "dirinya"
+        }
+      }
+    },
+    "representationRule": "Resolve state and country names in locked commentary language; for MY use selected state or federal territory plus Malaysia; otherwise country only.",
+    "missingIdentityPolicy": "Use kayak number if name missing; omit representation or use neutral wording when unknown."
   }
 }
