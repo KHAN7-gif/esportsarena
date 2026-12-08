@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -536,6 +536,86 @@
     "RESULT_PENDING": {
       "EN": "The finish is under review. We await confirmation.",
       "BM": "Keputusan penamat sedang disemak. Kita menantikan pengesahan."
+    },
+    "TOURNAMENT_OPEN": {
+      "EN": "Welcome to {tournament}, here in Labuan!",
+      "BM": "Selamat datang ke {tournament} di Labuan!"
+    },
+    "TEAM_INTRO": {
+      "EN": "Representing {team}, please welcome {player}.",
+      "BM": "Mewakili {team}, kita alu-alukan {player}."
+    },
+    "QUALIFICATION_START": {
+      "EN": "The qualification round is underway!",
+      "BM": "Pusingan kelayakan kini bermula!"
+    },
+    "HEAT_INTRO": {
+      "EN": "Welcome to heat {heat} of {tournament}.",
+      "BM": "Selamat datang ke saringan {heat} bagi {tournament}."
+    },
+    "QUALIFIED": {
+      "EN": "{player} has qualified for the next round!",
+      "BM": "{player} berjaya layak ke pusingan seterusnya!"
+    },
+    "SEMIFINAL_START": {
+      "EN": "The semifinal is underway!",
+      "BM": "Separuh akhir kini berlangsung!"
+    },
+    "GRAND_FINAL_INTRO": {
+      "EN": "This is the grand final of {tournament}!",
+      "BM": "Inilah grand final {tournament}!"
+    },
+    "FINALISTS_INTRO": {
+      "EN": "Our finalists are ready for the championship race!",
+      "BM": "Para finalis bersedia untuk perlumbaan kejuaraan!"
+    },
+    "CHAMPION": {
+      "EN": "Your champion of {tournament} is {player}!",
+      "BM": "Juara {tournament} ialah {player}!"
+    },
+    "CHAMPION_REPRESENTATION": {
+      "EN": "{player}, representing {representation}, is our champion!",
+      "BM": "{player}, mewakili {representation}, muncul juara!"
+    },
+    "PODIUM": {
+      "EN": "Gold goes to {gold}, silver to {silver}, and bronze to {bronze}.",
+      "BM": "Emas milik {gold}, perak milik {silver}, dan gangsa milik {bronze}."
+    },
+    "TOURNAMENT_RECORD": {
+      "EN": "A new tournament record for {player}: {record_time} seconds!",
+      "BM": "Rekod kejohanan baharu untuk {player}: {record_time} saat!"
+    },
+    "AWARD_CEREMONY": {
+      "EN": "We now move to the awards ceremony.",
+      "BM": "Kini kita beralih ke majlis penyampaian hadiah."
+    },
+    "TOURNAMENT_CLOSE": {
+      "EN": "Thank you for joining us at {tournament}.",
+      "BM": "Terima kasih kerana bersama kami di {tournament}."
+    },
+    "MORNING_MODE": {
+      "EN": "Good morning from the waters of Labuan!",
+      "BM": "Selamat pagi dari perairan Labuan!"
+    },
+    "AFTERNOON_MODE": {
+      "EN": "Good afternoon and welcome to the racing action in Labuan!",
+      "BM": "Selamat petang dan selamat datang ke aksi perlumbaan di Labuan!"
+    },
+    "NIGHT_MODE": {
+      "EN": "Welcome to night racing on the waters of Labuan!",
+      "BM": "Selamat datang ke perlumbaan malam di perairan Labuan!"
+    },
+    "RAIN_MODE": {
+      "EN": "Rain is falling over the race course.",
+      "BM": "Hujan sedang turun di laluan perlumbaan."
+    },
+    "FIREWORKS_START": {
+      "EN": "Look at that! Fireworks light up the night sky over Labuan!",
+      "BM": "Lihatlah! Bunga api menerangi langit malam Labuan!"
+    },
+    "FIREWORKS_CELEBRATION": {
+      "EN": "A spectacular fireworks celebration to mark the occasion!",
+      "BM": "Pertunjukan bunga api yang meriah untuk meraikan acara ini!"
     }
   },
   "countries": [
@@ -2838,6 +2918,198 @@
         "Keputusan akan diumumkan selepas pengesahan."
       ],
       "style": "CALM"
+    },
+    "TOURNAMENT_OPEN": {
+      "EN": [
+        "Welcome to {tournament}, here in Labuan!"
+      ],
+      "BM": [
+        "Selamat datang ke {tournament} di Labuan!"
+      ],
+      "style": "CALM"
+    },
+    "TEAM_INTRO": {
+      "EN": [
+        "Representing {team}, please welcome {player}."
+      ],
+      "BM": [
+        "Mewakili {team}, kita alu-alukan {player}."
+      ],
+      "style": "NORMAL"
+    },
+    "QUALIFICATION_START": {
+      "EN": [
+        "The qualification round is underway!"
+      ],
+      "BM": [
+        "Pusingan kelayakan kini bermula!"
+      ],
+      "style": "BUILDUP"
+    },
+    "HEAT_INTRO": {
+      "EN": [
+        "Welcome to heat {heat} of {tournament}."
+      ],
+      "BM": [
+        "Selamat datang ke saringan {heat} bagi {tournament}."
+      ],
+      "style": "NORMAL"
+    },
+    "QUALIFIED": {
+      "EN": [
+        "{player} has qualified for the next round!"
+      ],
+      "BM": [
+        "{player} berjaya layak ke pusingan seterusnya!"
+      ],
+      "style": "EXCITED"
+    },
+    "SEMIFINAL_START": {
+      "EN": [
+        "The semifinal is underway!"
+      ],
+      "BM": [
+        "Separuh akhir kini berlangsung!"
+      ],
+      "style": "BUILDUP"
+    },
+    "GRAND_FINAL_INTRO": {
+      "EN": [
+        "This is the grand final of {tournament}!"
+      ],
+      "BM": [
+        "Inilah grand final {tournament}!"
+      ],
+      "style": "DRAMATIC"
+    },
+    "FINALISTS_INTRO": {
+      "EN": [
+        "Our finalists are ready for the championship race!"
+      ],
+      "BM": [
+        "Para finalis bersedia untuk perlumbaan kejuaraan!"
+      ],
+      "style": "POWERFUL"
+    },
+    "CHAMPION": {
+      "EN": [
+        "Your champion of {tournament} is {player}!"
+      ],
+      "BM": [
+        "Juara {tournament} ialah {player}!"
+      ],
+      "style": "POWERFUL"
+    },
+    "CHAMPION_REPRESENTATION": {
+      "EN": [
+        "{player}, representing {representation}, is our champion!"
+      ],
+      "BM": [
+        "{player}, mewakili {representation}, muncul juara!"
+      ],
+      "style": "EXCITED"
+    },
+    "PODIUM": {
+      "EN": [
+        "Gold goes to {gold}, silver to {silver}, and bronze to {bronze}."
+      ],
+      "BM": [
+        "Emas milik {gold}, perak milik {silver}, dan gangsa milik {bronze}."
+      ],
+      "style": "NORMAL"
+    },
+    "TOURNAMENT_RECORD": {
+      "EN": [
+        "A new tournament record for {player}: {record_time} seconds!"
+      ],
+      "BM": [
+        "Rekod kejohanan baharu untuk {player}: {record_time} saat!"
+      ],
+      "style": "EXCITED"
+    },
+    "AWARD_CEREMONY": {
+      "EN": [
+        "We now move to the awards ceremony."
+      ],
+      "BM": [
+        "Kini kita beralih ke majlis penyampaian hadiah."
+      ],
+      "style": "CALM"
+    },
+    "TOURNAMENT_CLOSE": {
+      "EN": [
+        "Thank you for joining us at {tournament}."
+      ],
+      "BM": [
+        "Terima kasih kerana bersama kami di {tournament}."
+      ],
+      "style": "CALM"
+    },
+    "MORNING_MODE": {
+      "EN": [
+        "Good morning from the waters of Labuan!",
+        "A new morning of kayak racing awaits us."
+      ],
+      "BM": [
+        "Selamat pagi dari perairan Labuan!",
+        "Aksi perlumbaan kayak menanti kita pagi ini."
+      ],
+      "style": "CALM"
+    },
+    "AFTERNOON_MODE": {
+      "EN": [
+        "Good afternoon and welcome to the racing action in Labuan!",
+        "The afternoon race is about to begin."
+      ],
+      "BM": [
+        "Selamat petang dan selamat datang ke aksi perlumbaan di Labuan!",
+        "Perlumbaan petang bakal bermula."
+      ],
+      "style": "NORMAL"
+    },
+    "NIGHT_MODE": {
+      "EN": [
+        "Welcome to night racing on the waters of Labuan!",
+        "A special night of kayak racing awaits."
+      ],
+      "BM": [
+        "Selamat datang ke perlumbaan malam di perairan Labuan!",
+        "Malam istimewa perlumbaan kayak menanti kita."
+      ],
+      "style": "DRAMATIC"
+    },
+    "RAIN_MODE": {
+      "EN": [
+        "Rain is falling over the race course.",
+        "The paddlers are racing in wet conditions."
+      ],
+      "BM": [
+        "Hujan sedang turun di laluan perlumbaan.",
+        "Para pengayuh berlumba dalam keadaan hujan."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "FIREWORKS_START": {
+      "EN": [
+        "Look at that! Fireworks light up the night sky over Labuan!",
+        "What a spectacular display above the waterfront!"
+      ],
+      "BM": [
+        "Lihatlah! Bunga api menerangi langit malam Labuan!",
+        "Sungguh meriah pertunjukan bunga api di pesisir Labuan!"
+      ],
+      "style": "EXCITED"
+    },
+    "FIREWORKS_CELEBRATION": {
+      "EN": [
+        "A spectacular fireworks celebration to mark the occasion!",
+        "The night sky comes alive with colour!"
+      ],
+      "BM": [
+        "Pertunjukan bunga api yang meriah untuk meraikan acara ini!",
+        "Langit malam diserikan dengan pelbagai warna!"
+      ],
+      "style": "POWERFUL"
     }
   },
   "voiceIntelligence": {
@@ -3773,5 +4045,38 @@
       "RESULT_PENDING"
     ],
     "neverInventPersonalRivalry": true
+  },
+  "tournamentPolicy": {
+    "officialResultEvents": [
+      "QUALIFIED",
+      "CHAMPION",
+      "CHAMPION_REPRESENTATION",
+      "PODIUM",
+      "TOURNAMENT_RECORD"
+    ],
+    "requireOfficialConfirmation": true
+  },
+  "environmentPolicy": {
+    "source": "game_room",
+    "timeModes": [
+      "morning",
+      "afternoon",
+      "night"
+    ],
+    "weatherModes": [
+      "clear",
+      "cloudy",
+      "rain"
+    ],
+    "fireworks": {
+      "nightOnly": true,
+      "requireActiveEffect": true
+    },
+    "eventMap": {
+      "morning": "MORNING_MODE",
+      "afternoon": "AFTERNOON_MODE",
+      "night": "NIGHT_MODE",
+      "rain": "RAIN_MODE"
+    }
   }
 }
