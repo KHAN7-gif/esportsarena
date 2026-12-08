@@ -1,0 +1,30 @@
+// Standalone browser commentary adapter. Feed authoritative race events from the game.
+export class CommentaryEngine {
+ constructor(db,{onCaption=()=>{},onSpeaking=()=>{}}={}){this.db=db;this.language=db.defaultLanguage;this.locked=false;this.enabled=false;this.volume=.85;this.onCaption=onCaption;this.onSpeaking=onSpeaking;this.last=new Map();this.lastSpoken=-Infinity;this.queue=[];this.busy=false;this.generation=0;}
+ setLanguage(lang){if(this.locked||!this.db.supportedLanguages[lang])return false;this.language=lang;return true;}
+ beginRace(){if(this.locked)return false;this.stop();this.locked=true;this.last.clear();this.lastSpoken=-Infinity;return true;}
+ endRace(){if(this.busy||this.queue.length)return false;this.locked=false;return true;}
+ setEnabled(value){this.enabled=Boolean(value);if(!this.enabled)this.stop();}
+ stop(){this.generation++;this.queue=[];this.busy=false;this.current=null;globalThis.speechSynthesis?.cancel();this.onSpeaking(false);}
+ setVolume(v){if(Number.isFinite(v))this.volume=Math.max(0,Math.min(1,v));}
+ emit(event,fields={},meta={}){
+ if(!this.locked||!this.enabled)return false;
+ if(event.startsWith('LOCATION')&&meta.verifiedLocation!==true)return false;
+ if(event.includes('WINNER')&&meta.officialWinner!==true)return false;
+ if(event==='SPEED_RECORD'&&(!Number.isFinite(fields.speed)||fields.speed<0))return false;
+ const template=this.db.events[event]?.[this.language];if(!template)return false;
+ const text=template.replace(/\{(\w+)\}/g,(_,k)=>fields[k]==null?'':String(fields[k]));
+ if([...template.matchAll(/\{(\w+)\}/g)].some(m=>fields[m[1]]==null||String(fields[m[1]]).trim()===''))return false;
+ const now=performance.now(),key=event+':'+(fields.player||'')+':'+(fields.location||'');
+ if(now-(this.last.get(key)??-Infinity)<(event.startsWith('LOCATION')?60000:12000))return false;
+ const priority=this.db.commentaryPolicy.priority[event]??50;
+ const style=meta.style||({START:'POWERFUL',WINNER:'POWERFUL',PLAYER_WINNER_REPRESENTATION:'POWERFUL',OVERTAKE:'EXCITED',SPEED_RECORD:'EXCITED',SPRINT:'FAST',INTRO:'CALM'}[event]||'NORMAL');
+ this.queue.push({text,priority,style,now,key});this.queue.sort((a,b)=>b.priority-a.priority||a.now-b.now);this.queue=this.queue.slice(0,3);this.drain();return true;
+ }
+ drain(){if(this.busy||!this.enabled)return;const now=performance.now();this.queue=this.queue.filter(x=>now-x.now<8000);if(!this.queue.length)return;
+ const wait=Math.max(0,3000-(now-this.lastSpoken));if(wait){const g=this.generation;setTimeout(()=>{if(g===this.generation)this.drain()},wait);return;}
+ const item=this.queue.shift();this.last.set(item.key,now);this.onCaption(item.text);const synth=globalThis.speechSynthesis,locale=this.db.supportedLanguages[this.language];const voices=synth?.getVoices()||[];const voice=voices.find(v=>v.lang.toLowerCase()===locale.toLowerCase())||voices.find(v=>v.lang.split('-')[0].toLowerCase()===locale.split('-')[0].toLowerCase());if(!voice||!globalThis.SpeechSynthesisUtterance){this.lastSpoken=now;this.drain();return;}
+ const u=new SpeechSynthesisUtterance(item.text);u.voice=voice;u.lang=voice.lang;const [rate,pitch,volume]=this.db.voiceProfiles[item.style]||this.db.voiceProfiles.NORMAL;u.rate=rate;u.pitch=pitch;u.volume=volume*this.volume;this.busy=true;this.current=u;this.onSpeaking(true);const g=this.generation;const done=()=>{if(g!==this.generation||this.current!==u)return;this.current=null;this.busy=false;this.lastSpoken=performance.now();this.onSpeaking(false);this.drain();};u.onend=done;u.onerror=done;try{synth.speak(u)}catch{done();}
+ }
+}
+export async function loadCommentary(options){const response=await fetch(new URL('./database.json',import.meta.url));if(!response.ok)throw Error('Commentary database unavailable');return new CommentaryEngine(await response.json(),options);}
