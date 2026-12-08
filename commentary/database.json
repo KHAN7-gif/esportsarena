@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -54,102 +54,182 @@
     {
       "id": 1,
       "name": "International Sea Sports Complex",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "International Sea Sports Complex",
+        "BM": "Kompleks Sukan Laut Antarabangsa"
+      }
     },
     {
       "id": 2,
       "name": "Ramsey Point",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Ramsey Point",
+        "BM": "Ramsey Point"
+      }
     },
     {
       "id": 3,
       "name": "Labuan Marine Museum",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Labuan Marine Museum",
+        "BM": "Muzium Marin Labuan"
+      }
     },
     {
       "id": 4,
       "name": "Labuan Sign",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Labuan Sign",
+        "BM": "Papan Tanda Labuan"
+      }
     },
     {
       "id": 5,
       "name": "Anjung",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Anjung",
+        "BM": "Anjung"
+      }
     },
     {
       "id": 6,
       "name": "Beach Park",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Beach Park",
+        "BM": "Taman Pantai"
+      }
     },
     {
       "id": 7,
       "name": "International Lawn Bowls Arena",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "International Lawn Bowls Arena",
+        "BM": "Arena Lawn Bowls Antarabangsa"
+      }
     },
     {
       "id": 8,
       "name": "International Ferry Terminal",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "International Ferry Terminal",
+        "BM": "Terminal Feri Antarabangsa"
+      }
     },
     {
       "id": 9,
       "name": "Papan Island",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Papan Island",
+        "BM": "Pulau Papan"
+      }
     },
     {
       "id": 10,
       "name": "Papan Island Lighthouse",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Papan Island Lighthouse",
+        "BM": "Rumah Api Pulau Papan"
+      }
     },
     {
       "id": 11,
       "name": "PaddlerPulau Kayak Deck",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "PaddlerPulau Kayak Deck",
+        "BM": "Dek Kayak PaddlerPulau"
+      }
     },
     {
       "id": 12,
       "name": "Ramsey Point Tower",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Ramsey Point Tower",
+        "BM": "Menara Ramsey Point"
+      }
     },
     {
       "id": 13,
       "name": "Clock Tower",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Clock Tower",
+        "BM": "Menara Jam"
+      }
     },
     {
       "id": 14,
       "name": "Food Court",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Food Court",
+        "BM": "Medan Selera"
+      }
     },
     {
       "id": 15,
       "name": "Labuan Airport",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Labuan Airport",
+        "BM": "Lapangan Terbang Labuan"
+      }
     },
     {
       "id": 16,
       "name": "Masjid An-Nur",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Masjid An-Nur",
+        "BM": "Masjid An-Nur"
+      }
     },
     {
       "id": 17,
       "name": "Starting Gate",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Starting Gate",
+        "BM": "Gerbang Pelepasan"
+      }
     },
     {
       "id": 18,
       "name": "Turning Point",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Turning Point",
+        "BM": "Titik Pusingan"
+      }
     },
     {
       "id": 19,
       "name": "Finish Gate",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Finish Gate",
+        "BM": "Gerbang Penamat"
+      }
     },
     {
       "id": 20,
       "name": "Labuan Waterfront",
-      "verified": false
+      "verified": false,
+      "names": {
+        "EN": "Labuan Waterfront",
+        "BM": "Pesisir Labuan"
+      }
     }
   ],
   "events": {
@@ -2376,5 +2456,775 @@
     ],
     "requireAuthoritativeEvents": true,
     "neverInferFatigueOrWeather": true
+  },
+  "locationCommentary": {
+    "1": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching International Sea Sports Complex.",
+          "Coming up on the course: International Sea Sports Complex.",
+          "The race is heading towards International Sea Sports Complex."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Kompleks Sukan Laut Antarabangsa.",
+          "Lokasi seterusnya: Kompleks Sukan Laut Antarabangsa.",
+          "Perlumbaan kini menuju ke Kompleks Sukan Laut Antarabangsa."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing International Sea Sports Complex.",
+          "The race continues past International Sea Sports Complex.",
+          "We are now alongside International Sea Sports Complex."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Kompleks Sukan Laut Antarabangsa.",
+          "Perlumbaan diteruskan melepasi Kompleks Sukan Laut Antarabangsa.",
+          "Kita kini berada di sisi Kompleks Sukan Laut Antarabangsa."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "International Sea Sports Complex is now in view.",
+          "Our camera gives us a view of International Sea Sports Complex.",
+          "Here we can see International Sea Sports Complex in Labuan."
+        ],
+        "BM": [
+          "Kompleks Sukan Laut Antarabangsa kini kelihatan.",
+          "Kamera kita memaparkan Kompleks Sukan Laut Antarabangsa.",
+          "Di sini kita dapat melihat Kompleks Sukan Laut Antarabangsa di Labuan."
+        ]
+      }
+    },
+    "2": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Ramsey Point.",
+          "Coming up on the course: Ramsey Point.",
+          "The race is heading towards Ramsey Point."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Ramsey Point.",
+          "Lokasi seterusnya: Ramsey Point.",
+          "Perlumbaan kini menuju ke Ramsey Point."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Ramsey Point.",
+          "The race continues past Ramsey Point.",
+          "We are now alongside Ramsey Point."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Ramsey Point.",
+          "Perlumbaan diteruskan melepasi Ramsey Point.",
+          "Kita kini berada di sisi Ramsey Point."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Ramsey Point is now in view.",
+          "Our camera gives us a view of Ramsey Point.",
+          "Here we can see Ramsey Point in Labuan."
+        ],
+        "BM": [
+          "Ramsey Point kini kelihatan.",
+          "Kamera kita memaparkan Ramsey Point.",
+          "Di sini kita dapat melihat Ramsey Point di Labuan."
+        ]
+      }
+    },
+    "3": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Labuan Marine Museum.",
+          "Coming up on the course: Labuan Marine Museum.",
+          "The race is heading towards Labuan Marine Museum."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Muzium Marin Labuan.",
+          "Lokasi seterusnya: Muzium Marin Labuan.",
+          "Perlumbaan kini menuju ke Muzium Marin Labuan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Labuan Marine Museum.",
+          "The race continues past Labuan Marine Museum.",
+          "We are now alongside Labuan Marine Museum."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Muzium Marin Labuan.",
+          "Perlumbaan diteruskan melepasi Muzium Marin Labuan.",
+          "Kita kini berada di sisi Muzium Marin Labuan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Labuan Marine Museum is now in view.",
+          "Our camera gives us a view of Labuan Marine Museum.",
+          "Here we can see Labuan Marine Museum in Labuan."
+        ],
+        "BM": [
+          "Muzium Marin Labuan kini kelihatan.",
+          "Kamera kita memaparkan Muzium Marin Labuan.",
+          "Di sini kita dapat melihat Muzium Marin Labuan di Labuan."
+        ]
+      }
+    },
+    "4": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Labuan Sign.",
+          "Coming up on the course: Labuan Sign.",
+          "The race is heading towards Labuan Sign."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Papan Tanda Labuan.",
+          "Lokasi seterusnya: Papan Tanda Labuan.",
+          "Perlumbaan kini menuju ke Papan Tanda Labuan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Labuan Sign.",
+          "The race continues past Labuan Sign.",
+          "We are now alongside Labuan Sign."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Papan Tanda Labuan.",
+          "Perlumbaan diteruskan melepasi Papan Tanda Labuan.",
+          "Kita kini berada di sisi Papan Tanda Labuan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Labuan Sign is now in view.",
+          "Our camera gives us a view of Labuan Sign.",
+          "Here we can see Labuan Sign in Labuan."
+        ],
+        "BM": [
+          "Papan Tanda Labuan kini kelihatan.",
+          "Kamera kita memaparkan Papan Tanda Labuan.",
+          "Di sini kita dapat melihat Papan Tanda Labuan di Labuan."
+        ]
+      }
+    },
+    "5": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Anjung.",
+          "Coming up on the course: Anjung.",
+          "The race is heading towards Anjung."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Anjung.",
+          "Lokasi seterusnya: Anjung.",
+          "Perlumbaan kini menuju ke Anjung."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Anjung.",
+          "The race continues past Anjung.",
+          "We are now alongside Anjung."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Anjung.",
+          "Perlumbaan diteruskan melepasi Anjung.",
+          "Kita kini berada di sisi Anjung."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Anjung is now in view.",
+          "Our camera gives us a view of Anjung.",
+          "Here we can see Anjung in Labuan."
+        ],
+        "BM": [
+          "Anjung kini kelihatan.",
+          "Kamera kita memaparkan Anjung.",
+          "Di sini kita dapat melihat Anjung di Labuan."
+        ]
+      }
+    },
+    "6": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Beach Park.",
+          "Coming up on the course: Beach Park.",
+          "The race is heading towards Beach Park."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Taman Pantai.",
+          "Lokasi seterusnya: Taman Pantai.",
+          "Perlumbaan kini menuju ke Taman Pantai."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Beach Park.",
+          "The race continues past Beach Park.",
+          "We are now alongside Beach Park."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Taman Pantai.",
+          "Perlumbaan diteruskan melepasi Taman Pantai.",
+          "Kita kini berada di sisi Taman Pantai."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Beach Park is now in view.",
+          "Our camera gives us a view of Beach Park.",
+          "Here we can see Beach Park in Labuan."
+        ],
+        "BM": [
+          "Taman Pantai kini kelihatan.",
+          "Kamera kita memaparkan Taman Pantai.",
+          "Di sini kita dapat melihat Taman Pantai di Labuan."
+        ]
+      }
+    },
+    "7": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching International Lawn Bowls Arena.",
+          "Coming up on the course: International Lawn Bowls Arena.",
+          "The race is heading towards International Lawn Bowls Arena."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Arena Lawn Bowls Antarabangsa.",
+          "Lokasi seterusnya: Arena Lawn Bowls Antarabangsa.",
+          "Perlumbaan kini menuju ke Arena Lawn Bowls Antarabangsa."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing International Lawn Bowls Arena.",
+          "The race continues past International Lawn Bowls Arena.",
+          "We are now alongside International Lawn Bowls Arena."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Arena Lawn Bowls Antarabangsa.",
+          "Perlumbaan diteruskan melepasi Arena Lawn Bowls Antarabangsa.",
+          "Kita kini berada di sisi Arena Lawn Bowls Antarabangsa."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "International Lawn Bowls Arena is now in view.",
+          "Our camera gives us a view of International Lawn Bowls Arena.",
+          "Here we can see International Lawn Bowls Arena in Labuan."
+        ],
+        "BM": [
+          "Arena Lawn Bowls Antarabangsa kini kelihatan.",
+          "Kamera kita memaparkan Arena Lawn Bowls Antarabangsa.",
+          "Di sini kita dapat melihat Arena Lawn Bowls Antarabangsa di Labuan."
+        ]
+      }
+    },
+    "8": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching International Ferry Terminal.",
+          "Coming up on the course: International Ferry Terminal.",
+          "The race is heading towards International Ferry Terminal."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Terminal Feri Antarabangsa.",
+          "Lokasi seterusnya: Terminal Feri Antarabangsa.",
+          "Perlumbaan kini menuju ke Terminal Feri Antarabangsa."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing International Ferry Terminal.",
+          "The race continues past International Ferry Terminal.",
+          "We are now alongside International Ferry Terminal."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Terminal Feri Antarabangsa.",
+          "Perlumbaan diteruskan melepasi Terminal Feri Antarabangsa.",
+          "Kita kini berada di sisi Terminal Feri Antarabangsa."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "International Ferry Terminal is now in view.",
+          "Our camera gives us a view of International Ferry Terminal.",
+          "Here we can see International Ferry Terminal in Labuan."
+        ],
+        "BM": [
+          "Terminal Feri Antarabangsa kini kelihatan.",
+          "Kamera kita memaparkan Terminal Feri Antarabangsa.",
+          "Di sini kita dapat melihat Terminal Feri Antarabangsa di Labuan."
+        ]
+      }
+    },
+    "9": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Papan Island.",
+          "Coming up on the course: Papan Island.",
+          "The race is heading towards Papan Island."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Pulau Papan.",
+          "Lokasi seterusnya: Pulau Papan.",
+          "Perlumbaan kini menuju ke Pulau Papan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Papan Island.",
+          "The race continues past Papan Island.",
+          "We are now alongside Papan Island."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Pulau Papan.",
+          "Perlumbaan diteruskan melepasi Pulau Papan.",
+          "Kita kini berada di sisi Pulau Papan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Papan Island is now in view.",
+          "Our camera gives us a view of Papan Island.",
+          "Here we can see Papan Island in Labuan."
+        ],
+        "BM": [
+          "Pulau Papan kini kelihatan.",
+          "Kamera kita memaparkan Pulau Papan.",
+          "Di sini kita dapat melihat Pulau Papan di Labuan."
+        ]
+      }
+    },
+    "10": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Papan Island Lighthouse.",
+          "Coming up on the course: Papan Island Lighthouse.",
+          "The race is heading towards Papan Island Lighthouse."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Rumah Api Pulau Papan.",
+          "Lokasi seterusnya: Rumah Api Pulau Papan.",
+          "Perlumbaan kini menuju ke Rumah Api Pulau Papan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Papan Island Lighthouse.",
+          "The race continues past Papan Island Lighthouse.",
+          "We are now alongside Papan Island Lighthouse."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Rumah Api Pulau Papan.",
+          "Perlumbaan diteruskan melepasi Rumah Api Pulau Papan.",
+          "Kita kini berada di sisi Rumah Api Pulau Papan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Papan Island Lighthouse is now in view.",
+          "Our camera gives us a view of Papan Island Lighthouse.",
+          "Here we can see Papan Island Lighthouse in Labuan."
+        ],
+        "BM": [
+          "Rumah Api Pulau Papan kini kelihatan.",
+          "Kamera kita memaparkan Rumah Api Pulau Papan.",
+          "Di sini kita dapat melihat Rumah Api Pulau Papan di Labuan."
+        ]
+      }
+    },
+    "11": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching PaddlerPulau Kayak Deck.",
+          "Coming up on the course: PaddlerPulau Kayak Deck.",
+          "The race is heading towards PaddlerPulau Kayak Deck."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Dek Kayak PaddlerPulau.",
+          "Lokasi seterusnya: Dek Kayak PaddlerPulau.",
+          "Perlumbaan kini menuju ke Dek Kayak PaddlerPulau."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing PaddlerPulau Kayak Deck.",
+          "The race continues past PaddlerPulau Kayak Deck.",
+          "We are now alongside PaddlerPulau Kayak Deck."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Dek Kayak PaddlerPulau.",
+          "Perlumbaan diteruskan melepasi Dek Kayak PaddlerPulau.",
+          "Kita kini berada di sisi Dek Kayak PaddlerPulau."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "PaddlerPulau Kayak Deck is now in view.",
+          "Our camera gives us a view of PaddlerPulau Kayak Deck.",
+          "Here we can see PaddlerPulau Kayak Deck in Labuan."
+        ],
+        "BM": [
+          "Dek Kayak PaddlerPulau kini kelihatan.",
+          "Kamera kita memaparkan Dek Kayak PaddlerPulau.",
+          "Di sini kita dapat melihat Dek Kayak PaddlerPulau di Labuan."
+        ]
+      }
+    },
+    "12": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Ramsey Point Tower.",
+          "Coming up on the course: Ramsey Point Tower.",
+          "The race is heading towards Ramsey Point Tower."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Menara Ramsey Point.",
+          "Lokasi seterusnya: Menara Ramsey Point.",
+          "Perlumbaan kini menuju ke Menara Ramsey Point."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Ramsey Point Tower.",
+          "The race continues past Ramsey Point Tower.",
+          "We are now alongside Ramsey Point Tower."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Menara Ramsey Point.",
+          "Perlumbaan diteruskan melepasi Menara Ramsey Point.",
+          "Kita kini berada di sisi Menara Ramsey Point."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Ramsey Point Tower is now in view.",
+          "Our camera gives us a view of Ramsey Point Tower.",
+          "Here we can see Ramsey Point Tower in Labuan."
+        ],
+        "BM": [
+          "Menara Ramsey Point kini kelihatan.",
+          "Kamera kita memaparkan Menara Ramsey Point.",
+          "Di sini kita dapat melihat Menara Ramsey Point di Labuan."
+        ]
+      }
+    },
+    "13": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Clock Tower.",
+          "Coming up on the course: Clock Tower.",
+          "The race is heading towards Clock Tower."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Menara Jam.",
+          "Lokasi seterusnya: Menara Jam.",
+          "Perlumbaan kini menuju ke Menara Jam."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Clock Tower.",
+          "The race continues past Clock Tower.",
+          "We are now alongside Clock Tower."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Menara Jam.",
+          "Perlumbaan diteruskan melepasi Menara Jam.",
+          "Kita kini berada di sisi Menara Jam."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Clock Tower is now in view.",
+          "Our camera gives us a view of Clock Tower.",
+          "Here we can see Clock Tower in Labuan."
+        ],
+        "BM": [
+          "Menara Jam kini kelihatan.",
+          "Kamera kita memaparkan Menara Jam.",
+          "Di sini kita dapat melihat Menara Jam di Labuan."
+        ]
+      }
+    },
+    "14": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Food Court.",
+          "Coming up on the course: Food Court.",
+          "The race is heading towards Food Court."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Medan Selera.",
+          "Lokasi seterusnya: Medan Selera.",
+          "Perlumbaan kini menuju ke Medan Selera."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Food Court.",
+          "The race continues past Food Court.",
+          "We are now alongside Food Court."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Medan Selera.",
+          "Perlumbaan diteruskan melepasi Medan Selera.",
+          "Kita kini berada di sisi Medan Selera."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Food Court is now in view.",
+          "Our camera gives us a view of Food Court.",
+          "Here we can see Food Court in Labuan."
+        ],
+        "BM": [
+          "Medan Selera kini kelihatan.",
+          "Kamera kita memaparkan Medan Selera.",
+          "Di sini kita dapat melihat Medan Selera di Labuan."
+        ]
+      }
+    },
+    "15": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Labuan Airport.",
+          "Coming up on the course: Labuan Airport.",
+          "The race is heading towards Labuan Airport."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Lapangan Terbang Labuan.",
+          "Lokasi seterusnya: Lapangan Terbang Labuan.",
+          "Perlumbaan kini menuju ke Lapangan Terbang Labuan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Labuan Airport.",
+          "The race continues past Labuan Airport.",
+          "We are now alongside Labuan Airport."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Lapangan Terbang Labuan.",
+          "Perlumbaan diteruskan melepasi Lapangan Terbang Labuan.",
+          "Kita kini berada di sisi Lapangan Terbang Labuan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Labuan Airport is now in view.",
+          "Our camera gives us a view of Labuan Airport.",
+          "Here we can see Labuan Airport in Labuan."
+        ],
+        "BM": [
+          "Lapangan Terbang Labuan kini kelihatan.",
+          "Kamera kita memaparkan Lapangan Terbang Labuan.",
+          "Di sini kita dapat melihat Lapangan Terbang Labuan di Labuan."
+        ]
+      }
+    },
+    "16": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Masjid An-Nur.",
+          "Coming up on the course: Masjid An-Nur.",
+          "The race is heading towards Masjid An-Nur."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Masjid An-Nur.",
+          "Lokasi seterusnya: Masjid An-Nur.",
+          "Perlumbaan kini menuju ke Masjid An-Nur."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Masjid An-Nur.",
+          "The race continues past Masjid An-Nur.",
+          "We are now alongside Masjid An-Nur."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Masjid An-Nur.",
+          "Perlumbaan diteruskan melepasi Masjid An-Nur.",
+          "Kita kini berada di sisi Masjid An-Nur."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Masjid An-Nur is now in view.",
+          "Our camera gives us a view of Masjid An-Nur.",
+          "Here we can see Masjid An-Nur in Labuan."
+        ],
+        "BM": [
+          "Masjid An-Nur kini kelihatan.",
+          "Kamera kita memaparkan Masjid An-Nur.",
+          "Di sini kita dapat melihat Masjid An-Nur di Labuan."
+        ]
+      }
+    },
+    "17": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Starting Gate.",
+          "Coming up on the course: Starting Gate.",
+          "The race is heading towards Starting Gate."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Gerbang Pelepasan.",
+          "Lokasi seterusnya: Gerbang Pelepasan.",
+          "Perlumbaan kini menuju ke Gerbang Pelepasan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Starting Gate.",
+          "The race continues past Starting Gate.",
+          "We are now alongside Starting Gate."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Gerbang Pelepasan.",
+          "Perlumbaan diteruskan melepasi Gerbang Pelepasan.",
+          "Kita kini berada di sisi Gerbang Pelepasan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Starting Gate is now in view.",
+          "Our camera gives us a view of Starting Gate.",
+          "Here we can see Starting Gate in Labuan."
+        ],
+        "BM": [
+          "Gerbang Pelepasan kini kelihatan.",
+          "Kamera kita memaparkan Gerbang Pelepasan.",
+          "Di sini kita dapat melihat Gerbang Pelepasan di Labuan."
+        ]
+      }
+    },
+    "18": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Turning Point.",
+          "Coming up on the course: Turning Point.",
+          "The race is heading towards Turning Point."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Titik Pusingan.",
+          "Lokasi seterusnya: Titik Pusingan.",
+          "Perlumbaan kini menuju ke Titik Pusingan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Turning Point.",
+          "The race continues past Turning Point.",
+          "We are now alongside Turning Point."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Titik Pusingan.",
+          "Perlumbaan diteruskan melepasi Titik Pusingan.",
+          "Kita kini berada di sisi Titik Pusingan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Turning Point is now in view.",
+          "Our camera gives us a view of Turning Point.",
+          "Here we can see Turning Point in Labuan."
+        ],
+        "BM": [
+          "Titik Pusingan kini kelihatan.",
+          "Kamera kita memaparkan Titik Pusingan.",
+          "Di sini kita dapat melihat Titik Pusingan di Labuan."
+        ]
+      }
+    },
+    "19": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Finish Gate.",
+          "Coming up on the course: Finish Gate.",
+          "The race is heading towards Finish Gate."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Gerbang Penamat.",
+          "Lokasi seterusnya: Gerbang Penamat.",
+          "Perlumbaan kini menuju ke Gerbang Penamat."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Finish Gate.",
+          "The race continues past Finish Gate.",
+          "We are now alongside Finish Gate."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Gerbang Penamat.",
+          "Perlumbaan diteruskan melepasi Gerbang Penamat.",
+          "Kita kini berada di sisi Gerbang Penamat."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Finish Gate is now in view.",
+          "Our camera gives us a view of Finish Gate.",
+          "Here we can see Finish Gate in Labuan."
+        ],
+        "BM": [
+          "Gerbang Penamat kini kelihatan.",
+          "Kamera kita memaparkan Gerbang Penamat.",
+          "Di sini kita dapat melihat Gerbang Penamat di Labuan."
+        ]
+      }
+    },
+    "20": {
+      "LOCATION": {
+        "EN": [
+          "The paddlers are approaching Labuan Waterfront.",
+          "Coming up on the course: Labuan Waterfront.",
+          "The race is heading towards Labuan Waterfront."
+        ],
+        "BM": [
+          "Para pengayuh menghampiri Pesisir Labuan.",
+          "Lokasi seterusnya: Pesisir Labuan.",
+          "Perlumbaan kini menuju ke Pesisir Labuan."
+        ]
+      },
+      "LOCATION_PASS": {
+        "EN": [
+          "The paddlers are passing Labuan Waterfront.",
+          "The race continues past Labuan Waterfront.",
+          "We are now alongside Labuan Waterfront."
+        ],
+        "BM": [
+          "Para pengayuh sedang melepasi Pesisir Labuan.",
+          "Perlumbaan diteruskan melepasi Pesisir Labuan.",
+          "Kita kini berada di sisi Pesisir Labuan."
+        ]
+      },
+      "LOCATION_VISIBLE": {
+        "EN": [
+          "Labuan Waterfront is now in view.",
+          "Our camera gives us a view of Labuan Waterfront.",
+          "Here we can see Labuan Waterfront in Labuan."
+        ],
+        "BM": [
+          "Pesisir Labuan kini kelihatan.",
+          "Kamera kita memaparkan Pesisir Labuan.",
+          "Di sini kita dapat melihat Pesisir Labuan di Labuan."
+        ]
+      }
+    }
+  },
+  "locationPolicy": {
+    "requireVerifiedLocation": true,
+    "requireCameraVisibilityForVisible": true,
+    "priority": 30,
+    "cooldownSeconds": 60,
+    "neverAssumeOnCourse": true,
+    "coordinatesStatus": "unverified"
   }
 }
