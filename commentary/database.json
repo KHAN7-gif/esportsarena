@@ -1,0 +1,189 @@
+{
+  "version": 3,
+  "defaultLanguage": "EN",
+  "supportedLanguages": {
+    "EN": "en-GB",
+    "BM": "ms-MY"
+  },
+  "lockLanguageDuringRace": true,
+  "automaticLanguageFallback": false,
+  "missingVoicePolicy": "text-only",
+  "voiceProfiles": {
+    "CALM": [
+      0.85,
+      0.9,
+      0.65
+    ],
+    "NORMAL": [
+      1,
+      1,
+      0.8
+    ],
+    "ANALYTICAL": [
+      0.95,
+      1,
+      0.75
+    ],
+    "BUILDUP": [
+      1.1,
+      1.05,
+      0.85
+    ],
+    "FAST": [
+      1.25,
+      1.05,
+      0.9
+    ],
+    "POWERFUL": [
+      1.15,
+      0.95,
+      1
+    ],
+    "EXCITED": [
+      1.3,
+      1.15,
+      1
+    ],
+    "DRAMATIC": [
+      0.9,
+      0.9,
+      0.95
+    ]
+  },
+  "locations": [
+    {
+      "id": 1,
+      "name": "International Sea Sports Complex",
+      "verified": false
+    },
+    {
+      "id": 2,
+      "name": "Ramsey Point",
+      "verified": false
+    },
+    {
+      "id": 3,
+      "name": "Labuan Marine Museum",
+      "verified": false
+    },
+    {
+      "id": 4,
+      "name": "Labuan Sign",
+      "verified": false
+    },
+    {
+      "id": 5,
+      "name": "Anjung",
+      "verified": false
+    },
+    {
+      "id": 6,
+      "name": "Beach Park",
+      "verified": false
+    },
+    {
+      "id": 7,
+      "name": "International Lawn Bowls Arena",
+      "verified": false
+    },
+    {
+      "id": 8,
+      "name": "International Ferry Terminal",
+      "verified": false
+    },
+    {
+      "id": 9,
+      "name": "Papan Island",
+      "verified": false
+    },
+    {
+      "id": 10,
+      "name": "Papan Island Lighthouse",
+      "verified": false
+    },
+    {
+      "id": 11,
+      "name": "PaddlerPulau Kayak Deck",
+      "verified": false
+    },
+    {
+      "id": 12,
+      "name": "Ramsey Point Tower",
+      "verified": false
+    },
+    {
+      "id": 13,
+      "name": "Clock Tower",
+      "verified": false
+    },
+    {
+      "id": 14,
+      "name": "Food Court",
+      "verified": false
+    },
+    {
+      "id": 15,
+      "name": "Labuan Airport",
+      "verified": false
+    },
+    {
+      "id": 16,
+      "name": "Masjid An-Nur",
+      "verified": false
+    },
+    {
+      "id": 17,
+      "name": "Starting Gate",
+      "verified": false
+    },
+    {
+      "id": 18,
+      "name": "Turning Point",
+      "verified": false
+    },
+    {
+      "id": 19,
+      "name": "Finish Gate",
+      "verified": false
+    },
+    {
+      "id": 20,
+      "name": "Labuan Waterfront",
+      "verified": false
+    }
+  ],
+  "events": {
+    "INTRO": {
+      "EN": "Welcome to kayak racing in Labuan!",
+      "BM": "Selamat datang ke perlumbaan kayak di Labuan!"
+    },
+    "START": {
+      "EN": "And they're off!",
+      "BM": "Dan perlumbaan bermula!"
+    },
+    "OVERTAKE": {
+      "EN": "What a move! {player} passes {opponent}!",
+      "BM": "Pintasan hebat! {player} memintas {opponent}!"
+    },
+    "LOCATION": {
+      "EN": "Approaching {location}.",
+      "BM": "Menghampiri {location}."
+    },
+    "RECORD": {
+      "EN": "A new personal speed record for {player}!",
+      "BM": "Rekod kelajuan peribadi baharu untuk {player}!"
+    },
+    "SPRINT": {
+      "EN": "Every stroke counts!",
+      "BM": "Setiap kayuhan penting!"
+    },
+    "WINNER": {
+      "EN": "And we have a winner! {player}!",
+      "BM": "Dan inilah juara kita! {player}!"
+    },
+    "SUMMARY": {
+      "EN": "What a race here in Labuan!",
+      "BM": "Sungguh hebat perlumbaan di Labuan!"
+    }
+  }
+}
