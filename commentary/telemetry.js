@@ -1,7 +1,7 @@
 // V8: adapter for authoritative, ordered race snapshots. No live connection is assumed.
 export class RaceTelemetryBridge {
  constructor(engine){this.engine=engine;this.reset();}
- reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;this.environment={};this.leaderHistory=[];this.storyEvents=new Set();this.battleHistory=new Map();this.previousLeader=null;}
+ reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;this.environment={};this.leaderHistory=[];this.storyEvents=new Set();this.battleHistory=new Map();this.previousLeader=null;this.officialPodium=null;this.championAnnounced=false;}
  begin(raceId){if(!raceId||this.raceId!==null||!this.engine.beginRace())return false;this.reset();this.raceId=raceId;this.engine.setPhase('START');this.engine.emit('START');return true;}
  ingest(s){
  if(!s||this.raceId===null||s.raceId!==this.raceId||!Number.isSafeInteger(s.sequence)||s.sequence<=this.sequence||!Array.isArray(s.players))return false;
@@ -40,9 +40,11 @@ export class RaceTelemetryBridge {
  }
  if(s.location?.verified===true&&typeof s.location.name==='string'&&this.engine.db.locations.some(l=>l.verified===true&&l.name===s.location.name))emit('LOCATION_PASS',{location:s.location.name},{verifiedLocation:true});
  if(s.officialWinnerId&&!this.winner){const p=valid.find(x=>x.id===s.officialWinnerId&&x.finishConfirmed===true&&x.status==='finished');if(p){this.winner=p.id;this.engine.setPhase('FINISH');emit('WINNER',{player:name(p)},{officialWinner:true});}}
- if(s.status==='complete'&&this.winner&&!this.summary){this.summary=true;emit('SUMMARY');}
+ if(s.status==='complete'&&this.winner&&!this.summary){if(emit('SUMMARY'))this.summary=true;}
+ if(s.status==='complete'&&this.winner&&s.officialResult===true&&Array.isArray(s.officialPodiumIds)&&s.officialPodiumIds.length===3&&new Set(s.officialPodiumIds).size===3&&s.officialPodiumIds[0]===this.winner){const podium=s.officialPodiumIds.map(id=>valid.find(p=>p.id===id&&p.status==='finished'&&p.finishConfirmed===true));if(podium.every(Boolean)){this.engine.setPhase('CELEBRATION');if(!this.officialPodium&&emit('PODIUM',{gold:name(podium[0]),silver:name(podium[1]),bronze:name(podium[2])},{officialResult:true}))this.officialPodium=[...s.officialPodiumIds];if(s.tournamentStage==='GRAND_FINAL'&&!this.championAnnounced&&emit('CHAMPION',{player:name(podium[0]),tournament:String(s.tournamentName||'MDE eSPORTS ARENA')},{officialResult:true}))this.championAnnounced=true;}}
+
  return true;
  }
- getRaceStory(){return {raceId:this.raceId,winnerId:this.winner,leaderHistory:[...this.leaderHistory],players:[...this.players].map(([id,p])=>({id,...p})).sort((a,b)=>a.rank-b.rank)};}
+ getRaceStory(){return {raceId:this.raceId,winnerId:this.winner,podiumIds:this.officialPodium?[...this.officialPodium]:null,winnerStory:this.winner?{id:this.winner,...this.players.get(this.winner)}:null,leaderHistory:[...this.leaderHistory],players:[...this.players].map(([id,p])=>({id,...p})).sort((a,b)=>a.rank-b.rank)};}
  end(){if(!this.engine.endRace())return false;this.reset();return true;}
 }
