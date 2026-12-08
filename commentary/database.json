@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -1731,481 +1731,637 @@
     "FAST_START": {
       "EN": [
         "{player} launches off the line!",
-        "{player} gets away brilliantly!"
+        "{player} gets away brilliantly!",
+        "A sharp getaway from {player}!"
       ],
       "BM": [
         "{player} memulakan perlumbaan dengan pantas!",
-        "Permulaan cemerlang daripada {player}!"
+        "Permulaan cemerlang daripada {player}!",
+        "Pelepasan pantas daripada {player}!"
       ],
       "style": "POWERFUL"
     },
     "SLOW_START": {
       "EN": [
         "A cautious start from {player}.",
-        "{player} has ground to make up."
+        "{player} has ground to make up.",
+        "{player} is taking time to build pace."
       ],
       "BM": [
         "Permulaan berhati-hati daripada {player}.",
-        "{player} perlu merapatkan jurang."
+        "{player} perlu merapatkan jurang.",
+        "{player} mengambil masa untuk meningkatkan kelajuan."
       ],
       "style": "ANALYTICAL"
     },
     "STROKE_RHYTHM": {
       "EN": [
         "A steady paddling rhythm from {player}.",
-        "{player} maintains a consistent stroke rate."
+        "{player} maintains a consistent stroke rate.",
+        "Consistent strokes from {player}."
       ],
       "BM": [
         "Rentak kayuhan {player} cukup stabil.",
-        "{player} mengekalkan kadar kayuhan yang konsisten."
+        "{player} mengekalkan kadar kayuhan yang konsisten.",
+        "Kayuhan konsisten daripada {player}."
       ],
       "style": "ANALYTICAL"
     },
     "SPEED_BURST": {
       "EN": [
         "Look at that burst of speed from {player}!",
-        "{player} is really accelerating now!"
+        "{player} is really accelerating now!",
+        "A sudden surge from {player}!"
       ],
       "BM": [
         "Lihat pecutan hebat daripada {player}!",
-        "{player} kini memecut dengan pantas!"
+        "{player} kini memecut dengan pantas!",
+        "Pecutan mendadak daripada {player}!"
       ],
       "style": "EXCITED"
     },
     "SIDE_BY_SIDE": {
       "EN": [
         "They are side by side!",
-        "Stroke for stroke, neither gives way!"
+        "Stroke for stroke, neither gives way!",
+        "Neither kayak has a clear advantage!"
       ],
       "BM": [
         "Kedua-duanya kini seiring!",
-        "Kayuhan demi kayuhan, tiada yang mengalah!"
+        "Kayuhan demi kayuhan, tiada yang mengalah!",
+        "Tiada kayak mempunyai kelebihan yang jelas!"
       ],
       "style": "BUILDUP"
     },
     "POSITION_LOST": {
       "EN": [
         "{player} drops a position.",
-        "{player} has slipped back in the field."
+        "{player} has slipped back in the field.",
+        "{player} moves down the standings."
       ],
       "BM": [
         "{player} kehilangan satu kedudukan.",
-        "Kedudukan {player} kini menurun."
+        "Kedudukan {player} kini menurun.",
+        "{player} turun dalam kedudukan."
       ],
       "style": "ANALYTICAL"
     },
     "BREAKAWAY": {
       "EN": [
         "{player} is pulling clear of the field!",
-        "A commanding breakaway from {player}!"
+        "A commanding breakaway from {player}!",
+        "A clear gap is opening behind {player}."
       ],
       "BM": [
         "{player} semakin jauh meninggalkan pencabar!",
-        "{player} berjaya membuka jurang besar!"
+        "{player} berjaya membuka jurang besar!",
+        "Jurang jelas terbentuk di belakang {player}."
       ],
       "style": "POWERFUL"
     },
     "SPEED_DROP": {
       "EN": [
         "The pace has dropped for {player}.",
-        "{player} is losing speed."
+        "{player} is losing speed.",
+        "{player} has slowed down."
       ],
       "BM": [
         "Kelajuan {player} semakin menurun.",
-        "Rentak {player} kini semakin perlahan."
+        "Rentak {player} kini semakin perlahan.",
+        "Kelajuan {player} telah menurun."
       ],
       "style": "ANALYTICAL"
     },
     "TURN_APPROACH": {
       "EN": [
         "The turning point is coming up.",
-        "The paddlers are approaching the turn."
+        "The paddlers are approaching the turn.",
+        "The turn is just ahead."
       ],
       "BM": [
         "Titik pusingan semakin hampir.",
-        "Para pengayuh menghampiri kawasan pusingan."
+        "Para pengayuh menghampiri kawasan pusingan.",
+        "Pusingan berada di hadapan."
       ],
       "style": "BUILDUP"
     },
     "TURN_COMPLETE": {
       "EN": [
         "{player} is through the turn.",
-        "{player} has completed the turn."
+        "{player} has completed the turn.",
+        "The turn is complete for {player}."
       ],
       "BM": [
         "{player} telah melepasi pusingan.",
-        "Pusingan berjaya diselesaikan oleh {player}."
+        "Pusingan berjaya diselesaikan oleh {player}.",
+        "{player} selesai melakukan pusingan."
       ],
       "style": "NORMAL"
     },
     "FINAL_200": {
       "EN": [
         "Two hundred metres to go!",
-        "The final two hundred metres are here!"
+        "The final two hundred metres are here!",
+        "The finish is two hundred metres away!"
       ],
       "BM": [
         "Dua ratus meter lagi!",
-        "Kini memasuki dua ratus meter terakhir!"
+        "Kini memasuki dua ratus meter terakhir!",
+        "Garisan penamat dua ratus meter lagi!"
       ],
       "style": "BUILDUP"
     },
     "FINAL_100": {
       "EN": [
         "One hundred metres remaining!",
-        "Into the final hundred metres!"
+        "Into the final hundred metres!",
+        "The last hundred metres are underway!"
       ],
       "BM": [
         "Seratus meter lagi!",
-        "Kini memasuki seratus meter terakhir!"
+        "Kini memasuki seratus meter terakhir!",
+        "Seratus meter terakhir kini bermula!"
       ],
       "style": "FAST"
     },
     "FINAL_50": {
       "EN": [
         "Just fifty metres to the line!",
-        "Fifty metres! This is the final push!"
+        "Fifty metres! This is the final push!",
+        "The finish line is just fifty metres away!"
       ],
       "BM": [
         "Hanya lima puluh meter ke penamat!",
-        "Lima puluh meter! Inilah pecutan terakhir!"
+        "Lima puluh meter! Inilah pecutan terakhir!",
+        "Garisan penamat hanya lima puluh meter lagi!"
       ],
       "style": "EXCITED"
     },
     "FINAL_SPRINT": {
       "EN": [
         "Every stroke counts now!",
-        "This is the moment to give everything!"
+        "This is the moment to give everything!",
+        "The final push is on!"
       ],
       "BM": [
         "Setiap kayuhan amat penting sekarang!",
-        "Inilah masanya untuk memberikan segala kemampuan!"
+        "Inilah masanya untuk memberikan segala kemampuan!",
+        "Pecutan terakhir kini bermula!"
       ],
       "style": "POWERFUL"
     },
     "SECOND_PLACE": {
       "EN": [
         "{player} takes second place.",
-        "Second place goes to {player}."
+        "Second place goes to {player}.",
+        "{player} secures the runner-up spot."
       ],
       "BM": [
         "{player} meraih tempat kedua.",
-        "Tempat kedua menjadi milik {player}."
+        "Tempat kedua menjadi milik {player}.",
+        "{player} mengesahkan kedudukan naib juara."
       ],
       "style": "NORMAL"
     },
     "THIRD_PLACE": {
       "EN": [
         "{player} completes the podium in third.",
-        "Third place goes to {player}."
+        "Third place goes to {player}.",
+        "A third-place finish for {player}."
       ],
       "BM": [
         "{player} melengkapkan podium di tempat ketiga.",
-        "Tempat ketiga menjadi milik {player}."
+        "Tempat ketiga menjadi milik {player}.",
+        "{player} menamatkan perlumbaan di tempat ketiga."
       ],
       "style": "NORMAL"
     },
     "RACE_PAUSED": {
       "EN": [
         "The race has been paused.",
-        "We await the restart announcement."
+        "We await the restart announcement.",
+        "Racing is temporarily on hold."
       ],
       "BM": [
         "Perlumbaan dihentikan sementara.",
-        "Kita menantikan pengumuman sambungan perlumbaan."
+        "Kita menantikan pengumuman sambungan perlumbaan.",
+        "Perlumbaan ditangguhkan sementara."
       ],
       "style": "CALM"
     },
     "RACE_RESUMED": {
       "EN": [
         "The race is back underway!",
-        "Racing resumes!"
+        "Racing resumes!",
+        "The paddlers are racing again."
       ],
       "BM": [
         "Perlumbaan disambung semula!",
-        "Aksi perlumbaan kembali bermula!"
+        "Aksi perlumbaan kembali bermula!",
+        "Para pengayuh kembali berlumba."
       ],
       "style": "BUILDUP"
     },
     "RACE_CANCELLED": {
       "EN": [
         "The race has been cancelled.",
-        "Officials have confirmed the cancellation."
+        "Officials have confirmed the cancellation.",
+        "There will be no continuation of this race."
       ],
       "BM": [
         "Perlumbaan telah dibatalkan.",
-        "Pihak rasmi telah mengesahkan pembatalan."
+        "Pihak rasmi telah mengesahkan pembatalan.",
+        "Perlumbaan ini tidak akan diteruskan."
       ],
       "style": "CALM"
     },
     "HEADWIND": {
       "EN": [
         "The paddlers are facing a headwind.",
-        "A headwind is challenging the field."
+        "A headwind is challenging the field.",
+        "The wind is blowing against the direction of travel."
       ],
       "BM": [
         "Para pengayuh berdepan angin hadapan.",
-        "Angin hadapan mencabar para peserta."
+        "Angin hadapan mencabar para peserta.",
+        "Angin bertiup melawan arah perjalanan."
       ],
       "style": "ANALYTICAL"
     },
     "TAILWIND": {
       "EN": [
         "A tailwind is behind the paddlers.",
-        "The field is racing with a following wind."
+        "The field is racing with a following wind.",
+        "The wind is blowing in the direction of travel."
       ],
       "BM": [
         "Angin belakang mengiringi para pengayuh.",
-        "Peserta berlumba dengan tiupan angin dari belakang."
+        "Peserta berlumba dengan tiupan angin dari belakang.",
+        "Angin bertiup mengikut arah perjalanan."
       ],
       "style": "NORMAL"
     },
     "CROSSWIND": {
       "EN": [
         "A crosswind is sweeping across the course.",
-        "The paddlers are facing a crosswind."
+        "The paddlers are facing a crosswind.",
+        "The wind is coming across the racing line."
       ],
       "BM": [
         "Angin lintang bertiup merentasi laluan.",
-        "Para pengayuh berdepan angin lintang."
+        "Para pengayuh berdepan angin lintang.",
+        "Angin bertiup melintang laluan perlumbaan."
       ],
       "style": "ANALYTICAL"
     },
     "CALM_WATER": {
       "EN": [
         "The water is calm across the course.",
-        "Conditions on the water are calm."
+        "Conditions on the water are calm.",
+        "A calm surface across the course."
       ],
       "BM": [
         "Keadaan air di laluan perlumbaan tenang.",
-        "Permukaan air kelihatan tenang."
+        "Permukaan air kelihatan tenang.",
+        "Permukaan air tenang sepanjang laluan."
       ],
       "style": "CALM"
     },
     "CHOPPY_WATER": {
       "EN": [
         "Choppy water is testing the paddlers.",
-        "The field is navigating uneven water conditions."
+        "The field is navigating uneven water conditions.",
+        "The water is uneven across the course."
       ],
       "BM": [
         "Air berombak mencabar para pengayuh.",
-        "Peserta mengharungi keadaan air berombak."
+        "Peserta mengharungi keadaan air berombak.",
+        "Permukaan air berombak sepanjang laluan."
       ],
       "style": "ANALYTICAL"
     },
     "INTRO": {
       "EN": [
-        "Welcome to kayak racing in Labuan!"
+        "Welcome to kayak racing in Labuan!",
+        "Welcome to the action on the waters of Labuan!",
+        "The stage is set for another kayak race in Labuan."
       ],
       "BM": [
-        "Selamat datang ke perlumbaan kayak di Labuan!"
+        "Selamat datang ke perlumbaan kayak di Labuan!",
+        "Selamat datang ke aksi perlumbaan di perairan Labuan!",
+        "Segalanya bersedia untuk perlumbaan kayak di Labuan."
       ]
     },
     "START": {
       "EN": [
-        "And they're off!"
+        "And they're off!",
+        "The race is underway!",
+        "Away they go, and the battle begins!"
       ],
       "BM": [
-        "Dan perlumbaan bermula!"
+        "Dan perlumbaan bermula!",
+        "Perlumbaan kini berlangsung!",
+        "Para pengayuh sudah berlepas, persaingan bermula!"
       ]
     },
     "OVERTAKE": {
       "EN": [
-        "What a move! {player} passes {opponent}!"
+        "What a move! {player} passes {opponent}!",
+        "{player} finds a way past {opponent}!",
+        "A change of position as {player} moves ahead of {opponent}!"
       ],
       "BM": [
-        "Pintasan hebat! {player} memintas {opponent}!"
+        "Pintasan hebat! {player} memintas {opponent}!",
+        "{player} berjaya melepasi {opponent}!",
+        "Perubahan kedudukan apabila {player} mendahului {opponent}!"
       ]
     },
     "LOCATION": {
       "EN": [
-        "Approaching {location}."
+        "Approaching {location}.",
+        "The field is heading towards {location}.",
+        "Next up on the course is {location}."
       ],
       "BM": [
-        "Menghampiri {location}."
+        "Menghampiri {location}.",
+        "Para peserta menuju ke {location}.",
+        "Lokasi seterusnya di laluan ialah {location}."
       ]
     },
     "RECORD": {
       "EN": [
-        "A new personal speed record for {player}!"
+        "A new personal speed record for {player}!",
+        "{player} has just set a personal best for speed!",
+        "A new top speed for {player}!"
       ],
       "BM": [
-        "Rekod kelajuan peribadi baharu untuk {player}!"
+        "Rekod kelajuan peribadi baharu untuk {player}!",
+        "{player} baru sahaja mencatat kelajuan peribadi terbaik!",
+        "Kelajuan tertinggi baharu untuk {player}!"
       ]
     },
     "SPRINT": {
       "EN": [
-        "Every stroke counts!"
+        "Every stroke counts!",
+        "Keep that rhythm going!",
+        "The pressure is building with every stroke!"
       ],
       "BM": [
-        "Setiap kayuhan penting!"
+        "Setiap kayuhan penting!",
+        "Kekalkan rentak kayuhan!",
+        "Persaingan semakin sengit dengan setiap kayuhan!"
       ]
     },
     "WINNER": {
       "EN": [
-        "And we have a winner! {player}!"
+        "And we have a winner! {player}!",
+        "Victory belongs to {player}!",
+        "{player} takes the win!"
       ],
       "BM": [
-        "Dan inilah juara kita! {player}!"
+        "Dan inilah juara kita! {player}!",
+        "Kemenangan milik {player}!",
+        "{player} muncul juara!"
       ]
     },
     "SUMMARY": {
       "EN": [
-        "What a race here in Labuan!"
+        "What a race here in Labuan!",
+        "That brings our race in Labuan to a close.",
+        "A memorable contest on the waters of Labuan."
       ],
       "BM": [
-        "Sungguh hebat perlumbaan di Labuan!"
+        "Sungguh hebat perlumbaan di Labuan!",
+        "Tamatlah perlumbaan kita di Labuan.",
+        "Satu persaingan yang cukup menarik di perairan Labuan."
       ]
     },
     "PLAYER_INTRODUCTION": {
       "EN": [
-        "Introducing {player}, representing {representation}."
+        "Introducing {player}, representing {representation}.",
+        "On the water today is {player}, representing {representation}.",
+        "Let's welcome {player} from {representation}."
       ],
       "BM": [
-        "Memperkenalkan {player}, mewakili {representation}."
+        "Memperkenalkan {player}, mewakili {representation}.",
+        "Bersama kita hari ini ialah {player}, mewakili {representation}.",
+        "Kita alu-alukan {player} dari {representation}."
       ]
     },
     "PLAYER_ID": {
       "EN": [
-        "Kayak number {kayak_number}, {player}, is ready."
+        "Kayak number {kayak_number}, {player}, is ready.",
+        "Watch for kayak number {kayak_number}, paddled by {player}.",
+        "In kayak number {kayak_number}, we have {player}."
       ],
       "BM": [
-        "Kayak nombor {kayak_number}, {player}, sudah bersedia."
+        "Kayak nombor {kayak_number}, {player}, sudah bersedia.",
+        "Perhatikan kayak nombor {kayak_number}, dikayuh oleh {player}.",
+        "Di kayak nombor {kayak_number}, kita ada {player}."
       ]
     },
     "PLAYER_ACCELERATION": {
       "EN": [
-        "{player} is picking up speed. Look at {possessive} paddling rhythm!"
+        "{player} is picking up speed. Look at {possessive} paddling rhythm!",
+        "{player} is building momentum with every stroke.",
+        "The speed is rising for {player}."
       ],
       "BM": [
-        "{player} semakin memecut. Lihat rentak kayuhan beliau!"
+        "{player} semakin memecut. Lihat rentak kayuhan beliau!",
+        "{player} membina momentum dengan setiap kayuhan.",
+        "Kelajuan {player} semakin meningkat."
       ]
     },
     "PLAYER_OVERTAKE_IDENTITY": {
       "EN": [
-        "What a move from {player}! {subject_capitalized} is moving up the field!"
+        "What a move from {player}! {subject_capitalized} is moving up the field!",
+        "{player} makes a decisive pass!",
+        "A successful move up the field for {player}!"
       ],
       "BM": [
-        "Pintasan hebat daripada {player}! Kini beliau semakin memperbaiki kedudukan!"
+        "Pintasan hebat daripada {player}! Kini beliau semakin memperbaiki kedudukan!",
+        "{player} melakukan pintasan yang cukup meyakinkan!",
+        "{player} berjaya memperbaiki kedudukan!"
       ]
     },
     "PLAYER_WINNER_REPRESENTATION": {
       "EN": [
-        "And we have a winner! {player}, representing {representation}, takes the victory!"
+        "And we have a winner! {player}, representing {representation}, takes the victory!",
+        "Victory for {player} and {representation}!",
+        "{player} brings home the win for {representation}!"
       ],
       "BM": [
-        "Dan inilah juara kita! {player}, mewakili {representation}, meraih kemenangan!"
+        "Dan inilah juara kita! {player}, mewakili {representation}, meraih kemenangan!",
+        "Kemenangan buat {player} dan {representation}!",
+        "{player} membawa pulang kemenangan untuk {representation}!"
       ]
     },
     "COUNTDOWN": {
       "EN": [
-        "The race begins in {seconds} seconds."
+        "The race begins in {seconds} seconds.",
+        "Just {seconds} seconds until the start.",
+        "Stand by, {seconds} seconds to go."
       ],
       "BM": [
-        "Perlumbaan bermula dalam {seconds} saat."
+        "Perlumbaan bermula dalam {seconds} saat.",
+        "Hanya {seconds} saat sebelum pelepasan.",
+        "Bersedia, {seconds} saat lagi."
       ]
     },
     "LEADER_CHANGED": {
       "EN": [
-        "We have a new leader! {player} moves into first place!"
+        "We have a new leader! {player} moves into first place!",
+        "{player} takes over at the front!",
+        "First place now belongs to {player}!"
       ],
       "BM": [
-        "Pendahulu baharu! {player} kini di tempat pertama!"
+        "Pendahulu baharu! {player} kini di tempat pertama!",
+        "{player} mengambil alih kedudukan terdepan!",
+        "Tempat pertama kini milik {player}!"
       ]
     },
     "CLOSE_BATTLE": {
       "EN": [
-        "Just {gap} metres separate the paddlers!"
+        "Just {gap} metres separate the paddlers!",
+        "The gap is down to {gap} metres!",
+        "Only {gap} metres between them!"
       ],
       "BM": [
-        "Hanya {gap} meter memisahkan para pengayuh!"
+        "Hanya {gap} meter memisahkan para pengayuh!",
+        "Jurang kini hanya {gap} meter!",
+        "Hanya {gap} meter antara mereka!"
       ]
     },
     "HALFWAY": {
       "EN": [
-        "We have reached the halfway point."
+        "We have reached the halfway point.",
+        "Half the race is behind us.",
+        "We are at the midpoint of the course."
       ],
       "BM": [
-        "Perlumbaan sudah mencapai separuh jarak."
+        "Perlumbaan sudah mencapai separuh jarak.",
+        "Separuh perlumbaan telah dilalui.",
+        "Kita kini berada di pertengahan laluan."
       ]
     },
     "DISTANCE_REMAINING": {
       "EN": [
-        "Only {distance} metres remaining!"
+        "Only {distance} metres remaining!",
+        "There are {distance} metres left to race.",
+        "The finish is {distance} metres away!"
       ],
       "BM": [
-        "Hanya {distance} meter lagi!"
+        "Hanya {distance} meter lagi!",
+        "Baki perlumbaan ialah {distance} meter.",
+        "Garisan penamat hanya {distance} meter lagi!"
       ]
     },
     "SPEED_RECORD": {
       "EN": [
-        "A new personal speed record for {player}: {speed} kilometres per hour!"
+        "A new personal speed record for {player}: {speed} kilometres per hour!",
+        "{player} reaches a new personal best of {speed} kilometres per hour!",
+        "A personal top speed of {speed} kilometres per hour for {player}!"
       ],
       "BM": [
-        "Rekod kelajuan peribadi baharu untuk {player}: {speed} kilometer sejam!"
+        "Rekod kelajuan peribadi baharu untuk {player}: {speed} kilometer sejam!",
+        "{player} mencatat rekod peribadi {speed} kilometer sejam!",
+        "Kelajuan peribadi terbaik {player}, {speed} kilometer sejam!"
       ]
     },
     "FINISH": {
       "EN": [
-        "{player} crosses the finish line!"
+        "{player} crosses the finish line!",
+        "Across the line goes {player}!",
+        "{player} completes the course!"
       ],
       "BM": [
-        "{player} melepasi garisan penamat!"
+        "{player} melepasi garisan penamat!",
+        "{player} melintasi garisan penamat!",
+        "{player} menamatkan laluan perlumbaan!"
       ]
     },
     "WEATHER": {
       "EN": [
-        "Today's race conditions: {weather}."
+        "Today's race conditions: {weather}.",
+        "Race conditions are reported as {weather}.",
+        "The weather for this race: {weather}."
       ],
       "BM": [
-        "Keadaan cuaca perlumbaan: {weather}."
+        "Keadaan cuaca perlumbaan: {weather}.",
+        "Keadaan cuaca dilaporkan {weather}.",
+        "Cuaca bagi perlumbaan ini: {weather}."
       ]
     },
     "LOCATION_PASS": {
       "EN": [
-        "The paddlers are passing {location}."
+        "The paddlers are passing {location}.",
+        "The race is moving past {location}.",
+        "The paddlers have reached {location}."
       ],
       "BM": [
-        "Para pengayuh sedang melepasi {location}."
+        "Para pengayuh sedang melepasi {location}.",
+        "Perlumbaan kini melepasi {location}.",
+        "Para pengayuh telah tiba di {location}."
       ]
     },
     "LOCATION_VISIBLE": {
       "EN": [
-        "Here we can see {location}."
+        "Here we can see {location}.",
+        "{location} is in view.",
+        "We have a view of {location}."
       ],
       "BM": [
-        "Di sini kita dapat melihat {location}."
+        "Di sini kita dapat melihat {location}.",
+        "{location} kini kelihatan.",
+        "Kita dapat melihat {location}."
       ]
     },
     "SPEED_RECOVERY": {
       "EN": [
-        "{player} is picking up speed again."
+        "{player} is picking up speed again.",
+        "{player} is regaining momentum.",
+        "The pace is coming back for {player}."
       ],
       "BM": [
-        "{player} kembali memecut."
+        "{player} kembali memecut.",
+        "{player} kembali membina momentum.",
+        "Rentak kayuhan {player} kembali meningkat."
       ]
     },
     "EXTENDING_LEAD": {
       "EN": [
-        "{player} is extending the lead."
+        "{player} is extending the lead.",
+        "The advantage is growing for {player}.",
+        "{player} is opening up a bigger gap."
       ],
       "BM": [
-        "{player} semakin melebarkan kelebihan."
+        "{player} semakin melebarkan kelebihan.",
+        "Kelebihan {player} semakin meningkat.",
+        "{player} semakin melebarkan jurang."
       ]
     },
     "CLOSING_GAP": {
       "EN": [
-        "{player} is closing the gap."
+        "{player} is closing the gap.",
+        "{player} is gaining ground.",
+        "The gap is narrowing as {player} closes in."
       ],
       "BM": [
-        "{player} semakin merapatkan jurang."
+        "{player} semakin merapatkan jurang.",
+        "{player} semakin menghampiri pencabar.",
+        "Jurang semakin mengecil apabila {player} menghampiri."
       ]
     },
     "PHOTO_FINISH": {
       "EN": [
-        "An incredibly close finish! We await the official result."
+        "An incredibly close finish! We await the official result.",
+        "Too close to call! We need the official result.",
+        "A tight finish, with confirmation still to come."
       ],
       "BM": [
-        "Penamat yang amat sengit! Kita menantikan keputusan rasmi."
+        "Penamat yang amat sengit! Kita menantikan keputusan rasmi.",
+        "Terlalu rapat untuk dipastikan! Kita menantikan keputusan rasmi.",
+        "Penamat sengit, pengesahan rasmi masih ditunggu."
       ]
     }
   },
