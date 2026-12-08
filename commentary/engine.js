@@ -1,16 +1,18 @@
 // Standalone browser commentary adapter. Feed authoritative race events from the game.
 export class CommentaryEngine {
- constructor(db,{onCaption=()=>{},onSpeaking=()=>{}}={}){this.db=db;this.language=db.defaultLanguage;this.locked=false;this.enabled=false;this.volume=.85;this.onCaption=onCaption;this.onSpeaking=onSpeaking;this.last=new Map();this.lastSpoken=-Infinity;this.queue=[];this.busy=false;this.generation=0;this.timer=null;this.watchdog=null;this.nextGap=3000;this.pronunciations=new Map();}
+ constructor(db,{onCaption=()=>{},onSpeaking=()=>{}}={}){this.db=db;this.language=db.defaultLanguage;this.locked=false;this.enabled=false;this.volume=.85;this.onCaption=onCaption;this.onSpeaking=onSpeaking;this.last=new Map();this.lastSpoken=-Infinity;this.queue=[];this.busy=false;this.generation=0;this.timer=null;this.watchdog=null;this.nextGap=3000;this.pronunciations=new Map();this.phase=null;this.phases=["PRE_RACE","COUNTDOWN","START","EARLY_RACE","MID_RACE","FINAL_SPRINT","FINISH","CELEBRATION","FIREWORKS","CLOSING"];this.phaseRules={"INTRO":["PRE_RACE"],"COUNTDOWN":["COUNTDOWN"],"START":["START"],"HALFWAY":["MID_RACE"],"FINAL_200":["FINAL_SPRINT"],"FINAL_100":["FINAL_SPRINT"],"FINAL_50":["FINAL_SPRINT"],"FINAL_SPRINT":["FINAL_SPRINT"],"WINNER":["FINISH","CELEBRATION"],"CHAMPION":["CELEBRATION"],"PODIUM":["CELEBRATION"],"FIREWORKS_START":["FIREWORKS"],"FIREWORKS_CELEBRATION":["FIREWORKS"],"SUMMARY":["FINISH","CLOSING"],"TOURNAMENT_CLOSE":["CLOSING"]};}
  setLanguage(lang){if(this.locked||!this.db.supportedLanguages[lang])return false;this.language=lang;return true;}
- beginRace(){if(this.locked)return false;this.stop();this.locked=true;this.last.clear();this.lastSpoken=-Infinity;this.nextGap=0;return true;}
+ beginRace(){if(this.locked)return false;this.stop();this.locked=true;this.phase=null;this.last.clear();this.lastSpoken=-Infinity;this.nextGap=0;return true;}
  endRace(){if(this.busy||this.queue.length)return false;this.locked=false;return true;}
  setEnabled(value){this.enabled=Boolean(value);if(!this.enabled)this.stop();}
  stop(){clearTimeout(this.timer);clearTimeout(this.watchdog);this.timer=null;this.watchdog=null;this.generation++;this.queue=[];this.busy=false;this.current=null;this.activeKey=null;globalThis.speechSynthesis?.cancel();this.onSpeaking(false);}
  setVolume(v){if(Number.isFinite(v))this.volume=Math.max(0,Math.min(1,v));}
  setPronunciation(name,spoken,language=this.language){if(this.locked||!this.db.supportedLanguages[language]||typeof name!=='string'||!name.trim()||typeof spoken!=='string'||!spoken.trim())return false;this.pronunciations.set(language+':'+name,spoken);return true;}
  speechText(text){const entries=[...this.pronunciations].filter(([k])=>k.startsWith(this.language+':')).map(([k,v])=>[k.slice(this.language.length+1),v]).sort((a,b)=>b[0].length-a[0].length);if(!entries.length)return text;const lookup=new Map(entries);const escape=s=>Array.from(s,c=>String.fromCharCode(92)+'u{'+c.codePointAt(0).toString(16)+'}').join('');const pattern=new RegExp('(?<![\\p{L}\\p{N}])(?:'+entries.map(([k])=>escape(k)).join('|')+')(?![\\p{L}\\p{N}])','gu');return text.replace(pattern,m=>lookup.get(m));}
+ setPhase(phase){if(!this.locked||!this.phases.includes(phase)||this.phases.indexOf(phase)<this.phases.indexOf(this.phase))return false;this.phase=phase;this.queue=this.queue.filter(q=>!this.phaseRules[q.event]||this.phaseRules[q.event].includes(phase));return true;}
  emit(event,fields={},meta={}){
  if(!this.locked||!this.enabled)return false;
+ if(this.phase&&this.phaseRules[event]&&!this.phaseRules[event].includes(this.phase))return false;
  const perf=this.db.performancePolicy?.events?.[event];if(perf){if(meta.measuredData!==true|| (perf.requireConfirmed&&meta.officialFinish!==true))return false;const value=fields[perf.metric];if(!Number.isFinite(value)||value<0)return false;if(perf.metric==='progress'&&value>100)return false;if(perf.metric==='rank'&&(!Number.isInteger(value)||value<1||value>7))return false;if(perf.metric==='positions'&&(!Number.isInteger(value)||value<1||value>6))return false;}
  
  if(event.startsWith('LOCATION')&&meta.verifiedLocation!==true)return false;
@@ -36,7 +38,7 @@ export class CommentaryEngine {
  if(event==='RAIN_MODE'&&meta.weatherMode!=='rain')return false;
  if(event.startsWith('FIREWORKS_')&&(meta.timeMode!=='night'||meta.fireworksActive!==true))return false;
  this.variantHistory.set(variantKey,template);if(this.queue.some(q=>q.key===key)||this.activeKey===key)return false;
- this.queue.push({text,priority,style:emotionalStyle,now,key});this.queue.sort((a,b)=>b.priority-a.priority||a.now-b.now);this.queue=this.queue.slice(0,3);this.drain();return true;
+ this.queue.push({event,text,priority,style:emotionalStyle,now,key});this.queue.sort((a,b)=>b.priority-a.priority||a.now-b.now);this.queue=this.queue.slice(0,3);this.drain();return true;
  }
  drain(){if(this.busy||!this.enabled)return;const now=performance.now();this.queue=this.queue.filter(x=>now-x.now<8000);if(!this.queue.length)return;
  const gap=this.queue[0].priority>=90?Math.min(this.nextGap,700):this.nextGap;const wait=Math.max(0,gap-(now-this.lastSpoken));if(wait){if(this.timer===null){const g=this.generation;this.timer=setTimeout(()=>{this.timer=null;if(g===this.generation)this.drain()},wait);}return;}clearTimeout(this.timer);this.timer=null;
