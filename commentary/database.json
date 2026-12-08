@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -496,6 +496,46 @@
     "TOP_SPEED_COMPARISON": {
       "EN": "The highest measured speed for {player} is {speed} kilometres per hour.",
       "BM": "Kelajuan tertinggi yang dicatat oleh {player} ialah {speed} kilometer sejam."
+    },
+    "LEAD_BATTLE": {
+      "EN": "{player} and {opponent} are battling for the lead!",
+      "BM": "{player} dan {opponent} sedang merebut kedudukan pertama!"
+    },
+    "POSITION_BATTLE": {
+      "EN": "{player} is challenging {opponent} for position!",
+      "BM": "{player} mencabar kedudukan {opponent}!"
+    },
+    "COUNTER_OVERTAKE": {
+      "EN": "{player} strikes back and passes {opponent}!",
+      "BM": "{player} membalas dengan memintas {opponent}!"
+    },
+    "LEAD_REGAINED": {
+      "EN": "{player} is back in the lead!",
+      "BM": "{player} kembali mendahului perlumbaan!"
+    },
+    "COMEBACK": {
+      "EN": "What a recovery from {player}!",
+      "BM": "Kebangkitan hebat daripada {player}!"
+    },
+    "MULTIPLE_OVERTAKES": {
+      "EN": "{player} has gained several places in quick succession!",
+      "BM": "{player} memintas beberapa peserta dalam masa singkat!"
+    },
+    "THREE_WAY_BATTLE": {
+      "EN": "Three kayaks locked in a close battle!",
+      "BM": "Tiga kayak dalam persaingan sengit!"
+    },
+    "LEAD_UNDER_PRESSURE": {
+      "EN": "{opponent} is closing in on race leader {player}!",
+      "BM": "{opponent} semakin menghampiri pendahulu {player}!"
+    },
+    "FINAL_DUEL": {
+      "EN": "{player} and {opponent}, battling all the way to the line!",
+      "BM": "{player} dan {opponent} bersaing hingga ke garisan penamat!"
+    },
+    "RESULT_PENDING": {
+      "EN": "The finish is under review. We await confirmation.",
+      "BM": "Keputusan penamat sedang disemak. Kita menantikan pengesahan."
     }
   },
   "countries": [
@@ -2668,6 +2708,136 @@
         "Rekod kelajuan tertinggi {player} ialah {speed} kilometer sejam."
       ],
       "style": "ANALYTICAL"
+    },
+    "LEAD_BATTLE": {
+      "EN": [
+        "{player} and {opponent} are battling for the lead!",
+        "Neither {player} nor {opponent} is giving way at the front!",
+        "The fight for first place is on between {player} and {opponent}!"
+      ],
+      "BM": [
+        "{player} dan {opponent} sedang merebut kedudukan pertama!",
+        "{player} dan {opponent} tidak mahu mengalah di hadapan!",
+        "Perebutan tempat pertama antara {player} dan {opponent} semakin sengit!"
+      ],
+      "style": "EXCITED"
+    },
+    "POSITION_BATTLE": {
+      "EN": [
+        "{player} is challenging {opponent} for position!",
+        "The battle between {player} and {opponent} is heating up!",
+        "A tight contest for position between {player} and {opponent}!"
+      ],
+      "BM": [
+        "{player} mencabar kedudukan {opponent}!",
+        "Persaingan antara {player} dan {opponent} semakin sengit!",
+        "Perebutan kedudukan yang rapat antara {player} dan {opponent}!"
+      ],
+      "style": "BUILDUP"
+    },
+    "COUNTER_OVERTAKE": {
+      "EN": [
+        "{player} strikes back and passes {opponent}!",
+        "What a response! {player} retakes the position!",
+        "{player} turns the tables on {opponent}!"
+      ],
+      "BM": [
+        "{player} membalas dengan memintas {opponent}!",
+        "Balasan hebat! {player} merampas semula kedudukan!",
+        "{player} kembali mendahului {opponent}!"
+      ],
+      "style": "EXCITED"
+    },
+    "LEAD_REGAINED": {
+      "EN": [
+        "{player} is back in the lead!",
+        "First place is back in the hands of {player}!",
+        "{player} has reclaimed the lead!"
+      ],
+      "BM": [
+        "{player} kembali mendahului perlumbaan!",
+        "Tempat pertama kembali menjadi milik {player}!",
+        "{player} merampas semula kedudukan terdepan!"
+      ],
+      "style": "POWERFUL"
+    },
+    "COMEBACK": {
+      "EN": [
+        "What a recovery from {player}!",
+        "{player} is climbing back through the field!",
+        "A remarkable return to contention for {player}!"
+      ],
+      "BM": [
+        "Kebangkitan hebat daripada {player}!",
+        "{player} kembali memperbaiki kedudukan!",
+        "{player} kembali dalam persaingan!"
+      ],
+      "style": "EXCITED"
+    },
+    "MULTIPLE_OVERTAKES": {
+      "EN": [
+        "{player} has gained several places in quick succession!",
+        "A rapid climb through the field for {player}!",
+        "{player} is moving through the pack!"
+      ],
+      "BM": [
+        "{player} memintas beberapa peserta dalam masa singkat!",
+        "Peningkatan kedudukan pantas daripada {player}!",
+        "{player} semakin mara dalam kelompok peserta!"
+      ],
+      "style": "FAST"
+    },
+    "THREE_WAY_BATTLE": {
+      "EN": [
+        "Three kayaks locked in a close battle!",
+        "A three-way contest is unfolding!",
+        "Three paddlers, and barely anything between them!"
+      ],
+      "BM": [
+        "Tiga kayak dalam persaingan sengit!",
+        "Perebutan tiga penjuru sedang berlangsung!",
+        "Tiga pengayuh dengan jurang yang amat kecil!"
+      ],
+      "style": "EXCITED"
+    },
+    "LEAD_UNDER_PRESSURE": {
+      "EN": [
+        "{opponent} is closing in on race leader {player}!",
+        "The lead of {player} is coming under pressure from {opponent}!",
+        "{opponent} is gaining ground on {player} at the front!"
+      ],
+      "BM": [
+        "{opponent} semakin menghampiri pendahulu {player}!",
+        "Kedudukan terdepan {player} kini dicabar oleh {opponent}!",
+        "{opponent} semakin merapatkan jurang dengan {player}!"
+      ],
+      "style": "BUILDUP"
+    },
+    "FINAL_DUEL": {
+      "EN": [
+        "{player} and {opponent}, battling all the way to the line!",
+        "The final metres could decide this contest between {player} and {opponent}!",
+        "A thrilling finish is unfolding between {player} and {opponent}!"
+      ],
+      "BM": [
+        "{player} dan {opponent} bersaing hingga ke garisan penamat!",
+        "Meter terakhir bakal menentukan persaingan {player} dan {opponent}!",
+        "Penamat mendebarkan antara {player} dan {opponent}!"
+      ],
+      "style": "DRAMATIC"
+    },
+    "RESULT_PENDING": {
+      "EN": [
+        "The finish is under review. We await confirmation.",
+        "The official result is still pending.",
+        "We will announce the result once it is confirmed."
+      ],
+      "BM": [
+        "Keputusan penamat sedang disemak. Kita menantikan pengesahan.",
+        "Keputusan rasmi masih belum disahkan.",
+        "Keputusan akan diumumkan selepas pengesahan."
+      ],
+      "style": "CALM"
     }
   },
   "voiceIntelligence": {
@@ -3586,5 +3756,22 @@
         ]
       }
     }
+  },
+  "battlePolicy": {
+    "requireMeasuredData": true,
+    "requireConfirmedResult": true,
+    "events": [
+      "LEAD_BATTLE",
+      "POSITION_BATTLE",
+      "COUNTER_OVERTAKE",
+      "LEAD_REGAINED",
+      "COMEBACK",
+      "MULTIPLE_OVERTAKES",
+      "THREE_WAY_BATTLE",
+      "LEAD_UNDER_PRESSURE",
+      "FINAL_DUEL",
+      "RESULT_PENDING"
+    ],
+    "neverInventPersonalRivalry": true
   }
 }
