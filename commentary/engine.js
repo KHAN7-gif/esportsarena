@@ -9,6 +9,8 @@ export class CommentaryEngine {
  setVolume(v){if(Number.isFinite(v))this.volume=Math.max(0,Math.min(1,v));}
  emit(event,fields={},meta={}){
  if(!this.locked||!this.enabled)return false;
+ const perf=this.db.performancePolicy?.events?.[event];if(perf){if(meta.measuredData!==true|| (perf.requireConfirmed&&meta.officialFinish!==true))return false;const value=fields[perf.metric];if(!Number.isFinite(value)||value<0)return false;if(perf.metric==='progress'&&value>100)return false;if(perf.metric==='rank'&&(!Number.isInteger(value)||value<1||value>7))return false;if(perf.metric==='positions'&&(!Number.isInteger(value)||value<1||value>6))return false;}
+ 
  if(event.startsWith('LOCATION')&&meta.verifiedLocation!==true)return false;
  if(event.includes('WINNER')&&meta.officialWinner!==true)return false;
  if(event==='SPEED_RECORD'&&(!Number.isFinite(fields.speed)||fields.speed<0))return false;
