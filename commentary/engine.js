@@ -5,7 +5,7 @@ export class CommentaryEngine {
  beginRace(){if(this.locked)return false;this.stop();this.locked=true;this.last.clear();this.lastSpoken=-Infinity;return true;}
  endRace(){if(this.busy||this.queue.length)return false;this.locked=false;return true;}
  setEnabled(value){this.enabled=Boolean(value);if(!this.enabled)this.stop();}
- stop(){this.generation++;this.queue=[];this.busy=false;this.current=null;globalThis.speechSynthesis?.cancel();this.onSpeaking(false);}
+ stop(){this.generation++;this.queue=[];this.busy=false;this.current=null;this.activeKey=null;globalThis.speechSynthesis?.cancel();this.onSpeaking(false);}
  setVolume(v){if(Number.isFinite(v))this.volume=Math.max(0,Math.min(1,v));}
  emit(event,fields={},meta={}){
  if(!this.locked||!this.enabled)return false;
@@ -25,12 +25,21 @@ export class CommentaryEngine {
  if(now-(this.last.get(key)??-Infinity)<(event.startsWith('LOCATION')?60000:12000))return false;
  const priority=isLocation?(this.db.locationPolicy?.priority??30):(this.db.commentaryPolicy.priority[event]??50);
  const style=meta.style||this.db.commentaryVariants?.[event]?.style||({START:'POWERFUL',WINNER:'POWERFUL',PLAYER_WINNER_REPRESENTATION:'POWERFUL',OVERTAKE:'EXCITED',SPEED_RECORD:'EXCITED',SPRINT:'FAST',INTRO:'CALM'}[event]||'NORMAL');
- this.variantHistory.set(variantKey,template);this.queue.push({text,priority,style,now,key});this.queue.sort((a,b)=>b.priority-a.priority||a.now-b.now);this.queue=this.queue.slice(0,3);this.drain();return true;
+ const intensity=Number.isFinite(meta.intensity)&&meta.measuredData===true?Math.max(1,Math.min(5,Math.round(meta.intensity))):null;
+ const emotionalStyle=meta.style?style: intensity!==null&&['OVERTAKE','LEAD_BATTLE','POSITION_BATTLE','CLOSE_BATTLE','FINAL_DUEL','FINAL_SPRINT','SPRINT','LEAD_UNDER_PRESSURE','COUNTER_OVERTAKE'].includes(event)?['CALM','NORMAL','BUILDUP','POWERFUL','EXCITED'][intensity-1]:style;
+ if(this.db.battlePolicy?.events?.includes(event)&&meta.measuredData!==true)return false;
+ if(this.db.tournamentPolicy?.officialResultEvents?.includes(event)&&meta.officialResult!==true)return false;
+ const environment={MORNING_MODE:'morning',AFTERNOON_MODE:'afternoon',NIGHT_MODE:'night'};
+ if(environment[event]&&meta.timeMode!==environment[event])return false;
+ if(event==='RAIN_MODE'&&meta.weatherMode!=='rain')return false;
+ if(event.startsWith('FIREWORKS_')&&(meta.timeMode!=='night'||meta.fireworksActive!==true))return false;
+ this.variantHistory.set(variantKey,template);if(this.queue.some(q=>q.key===key)||this.activeKey===key)return false;
+ this.queue.push({text,priority,style:emotionalStyle,now,key});this.queue.sort((a,b)=>b.priority-a.priority||a.now-b.now);this.queue=this.queue.slice(0,3);this.drain();return true;
  }
  drain(){if(this.busy||!this.enabled)return;const now=performance.now();this.queue=this.queue.filter(x=>now-x.now<8000);if(!this.queue.length)return;
  const wait=Math.max(0,3000-(now-this.lastSpoken));if(wait){const g=this.generation;setTimeout(()=>{if(g===this.generation)this.drain()},wait);return;}
- const item=this.queue.shift();this.last.set(item.key,now);this.onCaption(item.text);const synth=globalThis.speechSynthesis,locale=this.db.supportedLanguages[this.language];const voices=synth?.getVoices()||[];const voice=voices.find(v=>v.lang.toLowerCase()===locale.toLowerCase())||voices.find(v=>v.lang.split('-')[0].toLowerCase()===locale.split('-')[0].toLowerCase());if(!voice||!globalThis.SpeechSynthesisUtterance){this.lastSpoken=now;this.drain();return;}
- const u=new SpeechSynthesisUtterance(item.text);u.voice=voice;u.lang=voice.lang;const [rate,pitch,volume]=this.db.voiceProfiles[item.style]||this.db.voiceProfiles.NORMAL;u.rate=rate;u.pitch=pitch;u.volume=volume*this.volume;this.busy=true;this.current=u;this.onSpeaking(true);const g=this.generation;const done=()=>{if(g!==this.generation||this.current!==u)return;this.current=null;this.busy=false;this.lastSpoken=performance.now();this.onSpeaking(false);this.drain();};u.onend=done;u.onerror=done;try{synth.speak(u)}catch{done();}
+ const item=this.queue.shift();this.activeKey=item.key;this.last.set(item.key,now);this.onCaption(item.text);const synth=globalThis.speechSynthesis,locale=this.db.supportedLanguages[this.language];const voices=synth?.getVoices()||[];const voice=voices.find(v=>v.lang.toLowerCase()===locale.toLowerCase())||voices.find(v=>v.lang.split('-')[0].toLowerCase()===locale.split('-')[0].toLowerCase());if(!voice||!globalThis.SpeechSynthesisUtterance){this.activeKey=null;this.lastSpoken=now;this.drain();return;}
+ const u=new SpeechSynthesisUtterance(item.text);u.voice=voice;u.lang=voice.lang;const [rate,pitch,volume]=this.db.voiceProfiles[item.style]||this.db.voiceProfiles.NORMAL;u.rate=rate;u.pitch=pitch;u.volume=volume*this.volume;this.busy=true;this.current=u;this.onSpeaking(true);const g=this.generation;const done=()=>{if(g!==this.generation||this.current!==u)return;this.current=null;this.activeKey=null;this.busy=false;this.lastSpoken=performance.now();this.onSpeaking(false);this.drain();};u.onend=done;u.onerror=done;try{synth.speak(u)}catch{done();}
  }
 }
 export async function loadCommentary(options){const response=await fetch(new URL('./database.json',import.meta.url));if(!response.ok)throw Error('Commentary database unavailable');return new CommentaryEngine(await response.json(),options);}
