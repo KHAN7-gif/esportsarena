@@ -1,7 +1,7 @@
 // V8: adapter for authoritative, ordered race snapshots. No live connection is assumed.
 export class RaceTelemetryBridge {
  constructor(engine){this.engine=engine;this.reset();}
- reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;this.environment={};}
+ reset(){this.raceId=null;this.sequence=-1;this.players=new Map();this.leader=null;this.finished=new Set();this.winner=null;this.thresholds=new Set();this.summary=false;this.environment={};this.leaderHistory=[];this.storyEvents=new Set();}
  begin(raceId){if(!raceId||this.raceId!==null||!this.engine.beginRace())return false;this.reset();this.raceId=raceId;this.engine.setPhase('START');this.engine.emit('START');return true;}
  ingest(s){
  if(!s||this.raceId===null||s.raceId!==this.raceId||!Number.isSafeInteger(s.sequence)||s.sequence<=this.sequence||!Array.isArray(s.players))return false;
@@ -16,9 +16,11 @@ export class RaceTelemetryBridge {
  if(env.timeMode==='night'&&env.fireworksActive===true&&this.environment.fireworksActive!==true)emit('FIREWORKS_START',{},{timeMode:'night',fireworksActive:true});
  this.environment={...env};
  if(leader&&this.leader&&this.leader!==leader.id)emit('LEADER_CHANGED',{player:name(leader)});
- if(leader)this.leader=leader.id;
+ if(leader&&this.leader!==leader.id){if(this.leaderHistory.includes(leader.id))emit('LEAD_REGAINED',{player:name(leader)},{measuredData:true});this.leaderHistory.push(leader.id);this.leader=leader.id;}
  for(const p of valid){
- const prev=this.players.get(p.id),player=name(p);
+ const prev=this.players.get(p.id),player=name(p);const initialRank=prev?.initialRank??p.rank,worstRank=Math.max(prev?.worstRank??p.rank,p.rank),bestRank=Math.min(prev?.bestRank??p.rank,p.rank);const gained=worstRank-p.rank;
+ if(prev&&p.status==='racing'&&gained>=3&&!this.storyEvents.has('comeback:'+p.id)){if(emit('COMEBACK',{player,positions:gained,rank:p.rank},{measuredData:true,intensity:4}))this.storyEvents.add('comeback:'+p.id);}
+ if(prev&&p.status==='racing'&&prev.rank-p.rank>=2)emit('POSITIONS_GAINED',{player,positions:prev.rank-p.rank},{measuredData:true});
  if(prev&&p.rank<prev.rank&&p.status==='racing'){
  const passed=valid.find(q=>q.id!==p.id&&this.players.get(q.id)?.rank<p.rank+ (prev.rank-p.rank)&&q.rank>p.rank&&this.players.get(q.id)?.rank<prev.rank);
  if(passed)emit('OVERTAKE',{player,opponent:name(passed)});
@@ -26,7 +28,7 @@ export class RaceTelemetryBridge {
  if(prev&&Number.isFinite(p.speedKmh)&&p.speedKmh>=0&&p.speedKmh>prev.bestSpeed+.05)emit('SPEED_RECORD',{player,speed:Math.round(p.speedKmh*10)/10});
  const bestSpeed=Math.max(prev?.bestSpeed??0,Number.isFinite(p.speedKmh)&&p.speedKmh>=0?p.speedKmh:0);
  if(p.status==='finished'&&p.finishConfirmed===true&&!this.finished.has(p.id)){this.finished.add(p.id);emit('FINISH',{player});}
- this.players.set(p.id,{rank:p.rank,bestSpeed});
+ this.players.set(p.id,{name:player,rank:p.rank,initialRank,worstRank,bestRank,bestSpeed,positionsGained:initialRank-p.rank,finished:this.finished.has(p.id)});
  }
  if(leader&&Number.isFinite(leader.remainingM)&&leader.remainingM>=0){
  for(const n of [200,100,50])if(leader.remainingM<=n&&!this.thresholds.has(n)){this.thresholds.add(n);if(leader.remainingM>n/2)emit('DISTANCE_REMAINING',{distance:Math.round(leader.remainingM)});}
@@ -36,5 +38,6 @@ export class RaceTelemetryBridge {
  if(s.status==='complete'&&this.winner&&!this.summary){this.summary=true;emit('SUMMARY');}
  return true;
  }
+ getRaceStory(){return {raceId:this.raceId,winnerId:this.winner,leaderHistory:[...this.leaderHistory],players:[...this.players].map(([id,p])=>({id,...p})).sort((a,b)=>a.rank-b.rank)};}
  end(){if(!this.engine.endRace())return false;this.reset();return true;}
 }
