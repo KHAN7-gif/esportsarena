@@ -12,13 +12,16 @@ export class CommentaryEngine {
  if(event.startsWith('LOCATION')&&meta.verifiedLocation!==true)return false;
  if(event.includes('WINNER')&&meta.officialWinner!==true)return false;
  if(event==='SPEED_RECORD'&&(!Number.isFinite(fields.speed)||fields.speed<0))return false;
- const variants=this.db.commentaryVariants?.[event]?.[this.language]||[this.db.events[event]?.[this.language]].filter(Boolean);if(!variants.length)return false;
- this.variantHistory??=new Map();const variantKey=this.language+':'+event;const previous=this.variantHistory.get(variantKey);const eligible=variants.filter(t=>t!==previous);const pool=eligible.length?eligible:variants;const template=pool[Math.floor(Math.random()*pool.length)];
+ const isLocation=event.startsWith('LOCATION');const loc=isLocation?this.db.locations.find(l=>l.name===fields.location||l.names?.[this.language]===fields.location):null;
+ if(isLocation&&(!loc||loc.verified!==true||meta.verifiedLocation!==true))return false;
+ if(event==='LOCATION_VISIBLE'&&meta.cameraVisible!==true)return false;
+ const variants=(loc?this.db.locationCommentary?.[loc.id]?.[event]?.[this.language]:null)||this.db.commentaryVariants?.[event]?.[this.language]||[this.db.events[event]?.[this.language]].filter(Boolean);if(!variants.length)return false;
+ this.variantHistory??=new Map();const variantKey=this.language+':'+event+':'+(loc?.id||'');const previous=this.variantHistory.get(variantKey);const eligible=variants.filter(t=>t!==previous);const pool=eligible.length?eligible:variants;const template=pool[Math.floor(Math.random()*pool.length)];
  const text=template.replace(/\{(\w+)\}/g,(_,k)=>fields[k]==null?'':String(fields[k]));
  if([...template.matchAll(/\{(\w+)\}/g)].some(m=>fields[m[1]]==null||String(fields[m[1]]).trim()===''))return false;
  const now=performance.now(),key=event+':'+(fields.player||'')+':'+(fields.location||'');
  if(now-(this.last.get(key)??-Infinity)<(event.startsWith('LOCATION')?60000:12000))return false;
- const priority=this.db.commentaryPolicy.priority[event]??50;
+ const priority=isLocation?(this.db.locationPolicy?.priority??30):(this.db.commentaryPolicy.priority[event]??50);
  const style=meta.style||this.db.commentaryVariants?.[event]?.style||({START:'POWERFUL',WINNER:'POWERFUL',PLAYER_WINNER_REPRESENTATION:'POWERFUL',OVERTAKE:'EXCITED',SPEED_RECORD:'EXCITED',SPRINT:'FAST',INTRO:'CALM'}[event]||'NORMAL');
  this.variantHistory.set(variantKey,template);this.queue.push({text,priority,style,now,key});this.queue.sort((a,b)=>b.priority-a.priority||a.now-b.now);this.queue=this.queue.slice(0,3);this.drain();return true;
  }
