@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 9,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -260,6 +260,102 @@
     "PHOTO_FINISH": {
       "EN": "An incredibly close finish! We await the official result.",
       "BM": "Penamat yang amat sengit! Kita menantikan keputusan rasmi."
+    },
+    "FAST_START": {
+      "EN": "{player} launches off the line!",
+      "BM": "{player} memulakan perlumbaan dengan pantas!"
+    },
+    "SLOW_START": {
+      "EN": "A cautious start from {player}.",
+      "BM": "Permulaan berhati-hati daripada {player}."
+    },
+    "STROKE_RHYTHM": {
+      "EN": "A steady paddling rhythm from {player}.",
+      "BM": "Rentak kayuhan {player} cukup stabil."
+    },
+    "SPEED_BURST": {
+      "EN": "Look at that burst of speed from {player}!",
+      "BM": "Lihat pecutan hebat daripada {player}!"
+    },
+    "SIDE_BY_SIDE": {
+      "EN": "They are side by side!",
+      "BM": "Kedua-duanya kini seiring!"
+    },
+    "POSITION_LOST": {
+      "EN": "{player} drops a position.",
+      "BM": "{player} kehilangan satu kedudukan."
+    },
+    "BREAKAWAY": {
+      "EN": "{player} is pulling clear of the field!",
+      "BM": "{player} semakin jauh meninggalkan pencabar!"
+    },
+    "SPEED_DROP": {
+      "EN": "The pace has dropped for {player}.",
+      "BM": "Kelajuan {player} semakin menurun."
+    },
+    "TURN_APPROACH": {
+      "EN": "The turning point is coming up.",
+      "BM": "Titik pusingan semakin hampir."
+    },
+    "TURN_COMPLETE": {
+      "EN": "{player} is through the turn.",
+      "BM": "{player} telah melepasi pusingan."
+    },
+    "FINAL_200": {
+      "EN": "Two hundred metres to go!",
+      "BM": "Dua ratus meter lagi!"
+    },
+    "FINAL_100": {
+      "EN": "One hundred metres remaining!",
+      "BM": "Seratus meter lagi!"
+    },
+    "FINAL_50": {
+      "EN": "Just fifty metres to the line!",
+      "BM": "Hanya lima puluh meter ke penamat!"
+    },
+    "FINAL_SPRINT": {
+      "EN": "Every stroke counts now!",
+      "BM": "Setiap kayuhan amat penting sekarang!"
+    },
+    "SECOND_PLACE": {
+      "EN": "{player} takes second place.",
+      "BM": "{player} meraih tempat kedua."
+    },
+    "THIRD_PLACE": {
+      "EN": "{player} completes the podium in third.",
+      "BM": "{player} melengkapkan podium di tempat ketiga."
+    },
+    "RACE_PAUSED": {
+      "EN": "The race has been paused.",
+      "BM": "Perlumbaan dihentikan sementara."
+    },
+    "RACE_RESUMED": {
+      "EN": "The race is back underway!",
+      "BM": "Perlumbaan disambung semula!"
+    },
+    "RACE_CANCELLED": {
+      "EN": "The race has been cancelled.",
+      "BM": "Perlumbaan telah dibatalkan."
+    },
+    "HEADWIND": {
+      "EN": "The paddlers are facing a headwind.",
+      "BM": "Para pengayuh berdepan angin hadapan."
+    },
+    "TAILWIND": {
+      "EN": "A tailwind is behind the paddlers.",
+      "BM": "Angin belakang mengiringi para pengayuh."
+    },
+    "CROSSWIND": {
+      "EN": "A crosswind is sweeping across the course.",
+      "BM": "Angin lintang bertiup merentasi laluan."
+    },
+    "CALM_WATER": {
+      "EN": "The water is calm across the course.",
+      "BM": "Keadaan air di laluan perlumbaan tenang."
+    },
+    "CHOPPY_WATER": {
+      "EN": "Choppy water is testing the paddlers.",
+      "BM": "Air berombak mencabar para pengayuh."
     }
   },
   "countries": [
@@ -1630,5 +1726,499 @@
       "EN": "rain",
       "BM": "hujan"
     }
+  },
+  "commentaryVariants": {
+    "FAST_START": {
+      "EN": [
+        "{player} launches off the line!",
+        "{player} gets away brilliantly!"
+      ],
+      "BM": [
+        "{player} memulakan perlumbaan dengan pantas!",
+        "Permulaan cemerlang daripada {player}!"
+      ],
+      "style": "POWERFUL"
+    },
+    "SLOW_START": {
+      "EN": [
+        "A cautious start from {player}.",
+        "{player} has ground to make up."
+      ],
+      "BM": [
+        "Permulaan berhati-hati daripada {player}.",
+        "{player} perlu merapatkan jurang."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "STROKE_RHYTHM": {
+      "EN": [
+        "A steady paddling rhythm from {player}.",
+        "{player} maintains a consistent stroke rate."
+      ],
+      "BM": [
+        "Rentak kayuhan {player} cukup stabil.",
+        "{player} mengekalkan kadar kayuhan yang konsisten."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "SPEED_BURST": {
+      "EN": [
+        "Look at that burst of speed from {player}!",
+        "{player} is really accelerating now!"
+      ],
+      "BM": [
+        "Lihat pecutan hebat daripada {player}!",
+        "{player} kini memecut dengan pantas!"
+      ],
+      "style": "EXCITED"
+    },
+    "SIDE_BY_SIDE": {
+      "EN": [
+        "They are side by side!",
+        "Stroke for stroke, neither gives way!"
+      ],
+      "BM": [
+        "Kedua-duanya kini seiring!",
+        "Kayuhan demi kayuhan, tiada yang mengalah!"
+      ],
+      "style": "BUILDUP"
+    },
+    "POSITION_LOST": {
+      "EN": [
+        "{player} drops a position.",
+        "{player} has slipped back in the field."
+      ],
+      "BM": [
+        "{player} kehilangan satu kedudukan.",
+        "Kedudukan {player} kini menurun."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "BREAKAWAY": {
+      "EN": [
+        "{player} is pulling clear of the field!",
+        "A commanding breakaway from {player}!"
+      ],
+      "BM": [
+        "{player} semakin jauh meninggalkan pencabar!",
+        "{player} berjaya membuka jurang besar!"
+      ],
+      "style": "POWERFUL"
+    },
+    "SPEED_DROP": {
+      "EN": [
+        "The pace has dropped for {player}.",
+        "{player} is losing speed."
+      ],
+      "BM": [
+        "Kelajuan {player} semakin menurun.",
+        "Rentak {player} kini semakin perlahan."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "TURN_APPROACH": {
+      "EN": [
+        "The turning point is coming up.",
+        "The paddlers are approaching the turn."
+      ],
+      "BM": [
+        "Titik pusingan semakin hampir.",
+        "Para pengayuh menghampiri kawasan pusingan."
+      ],
+      "style": "BUILDUP"
+    },
+    "TURN_COMPLETE": {
+      "EN": [
+        "{player} is through the turn.",
+        "{player} has completed the turn."
+      ],
+      "BM": [
+        "{player} telah melepasi pusingan.",
+        "Pusingan berjaya diselesaikan oleh {player}."
+      ],
+      "style": "NORMAL"
+    },
+    "FINAL_200": {
+      "EN": [
+        "Two hundred metres to go!",
+        "The final two hundred metres are here!"
+      ],
+      "BM": [
+        "Dua ratus meter lagi!",
+        "Kini memasuki dua ratus meter terakhir!"
+      ],
+      "style": "BUILDUP"
+    },
+    "FINAL_100": {
+      "EN": [
+        "One hundred metres remaining!",
+        "Into the final hundred metres!"
+      ],
+      "BM": [
+        "Seratus meter lagi!",
+        "Kini memasuki seratus meter terakhir!"
+      ],
+      "style": "FAST"
+    },
+    "FINAL_50": {
+      "EN": [
+        "Just fifty metres to the line!",
+        "Fifty metres! This is the final push!"
+      ],
+      "BM": [
+        "Hanya lima puluh meter ke penamat!",
+        "Lima puluh meter! Inilah pecutan terakhir!"
+      ],
+      "style": "EXCITED"
+    },
+    "FINAL_SPRINT": {
+      "EN": [
+        "Every stroke counts now!",
+        "This is the moment to give everything!"
+      ],
+      "BM": [
+        "Setiap kayuhan amat penting sekarang!",
+        "Inilah masanya untuk memberikan segala kemampuan!"
+      ],
+      "style": "POWERFUL"
+    },
+    "SECOND_PLACE": {
+      "EN": [
+        "{player} takes second place.",
+        "Second place goes to {player}."
+      ],
+      "BM": [
+        "{player} meraih tempat kedua.",
+        "Tempat kedua menjadi milik {player}."
+      ],
+      "style": "NORMAL"
+    },
+    "THIRD_PLACE": {
+      "EN": [
+        "{player} completes the podium in third.",
+        "Third place goes to {player}."
+      ],
+      "BM": [
+        "{player} melengkapkan podium di tempat ketiga.",
+        "Tempat ketiga menjadi milik {player}."
+      ],
+      "style": "NORMAL"
+    },
+    "RACE_PAUSED": {
+      "EN": [
+        "The race has been paused.",
+        "We await the restart announcement."
+      ],
+      "BM": [
+        "Perlumbaan dihentikan sementara.",
+        "Kita menantikan pengumuman sambungan perlumbaan."
+      ],
+      "style": "CALM"
+    },
+    "RACE_RESUMED": {
+      "EN": [
+        "The race is back underway!",
+        "Racing resumes!"
+      ],
+      "BM": [
+        "Perlumbaan disambung semula!",
+        "Aksi perlumbaan kembali bermula!"
+      ],
+      "style": "BUILDUP"
+    },
+    "RACE_CANCELLED": {
+      "EN": [
+        "The race has been cancelled.",
+        "Officials have confirmed the cancellation."
+      ],
+      "BM": [
+        "Perlumbaan telah dibatalkan.",
+        "Pihak rasmi telah mengesahkan pembatalan."
+      ],
+      "style": "CALM"
+    },
+    "HEADWIND": {
+      "EN": [
+        "The paddlers are facing a headwind.",
+        "A headwind is challenging the field."
+      ],
+      "BM": [
+        "Para pengayuh berdepan angin hadapan.",
+        "Angin hadapan mencabar para peserta."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "TAILWIND": {
+      "EN": [
+        "A tailwind is behind the paddlers.",
+        "The field is racing with a following wind."
+      ],
+      "BM": [
+        "Angin belakang mengiringi para pengayuh.",
+        "Peserta berlumba dengan tiupan angin dari belakang."
+      ],
+      "style": "NORMAL"
+    },
+    "CROSSWIND": {
+      "EN": [
+        "A crosswind is sweeping across the course.",
+        "The paddlers are facing a crosswind."
+      ],
+      "BM": [
+        "Angin lintang bertiup merentasi laluan.",
+        "Para pengayuh berdepan angin lintang."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "CALM_WATER": {
+      "EN": [
+        "The water is calm across the course.",
+        "Conditions on the water are calm."
+      ],
+      "BM": [
+        "Keadaan air di laluan perlumbaan tenang.",
+        "Permukaan air kelihatan tenang."
+      ],
+      "style": "CALM"
+    },
+    "CHOPPY_WATER": {
+      "EN": [
+        "Choppy water is testing the paddlers.",
+        "The field is navigating uneven water conditions."
+      ],
+      "BM": [
+        "Air berombak mencabar para pengayuh.",
+        "Peserta mengharungi keadaan air berombak."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "INTRO": {
+      "EN": [
+        "Welcome to kayak racing in Labuan!"
+      ],
+      "BM": [
+        "Selamat datang ke perlumbaan kayak di Labuan!"
+      ]
+    },
+    "START": {
+      "EN": [
+        "And they're off!"
+      ],
+      "BM": [
+        "Dan perlumbaan bermula!"
+      ]
+    },
+    "OVERTAKE": {
+      "EN": [
+        "What a move! {player} passes {opponent}!"
+      ],
+      "BM": [
+        "Pintasan hebat! {player} memintas {opponent}!"
+      ]
+    },
+    "LOCATION": {
+      "EN": [
+        "Approaching {location}."
+      ],
+      "BM": [
+        "Menghampiri {location}."
+      ]
+    },
+    "RECORD": {
+      "EN": [
+        "A new personal speed record for {player}!"
+      ],
+      "BM": [
+        "Rekod kelajuan peribadi baharu untuk {player}!"
+      ]
+    },
+    "SPRINT": {
+      "EN": [
+        "Every stroke counts!"
+      ],
+      "BM": [
+        "Setiap kayuhan penting!"
+      ]
+    },
+    "WINNER": {
+      "EN": [
+        "And we have a winner! {player}!"
+      ],
+      "BM": [
+        "Dan inilah juara kita! {player}!"
+      ]
+    },
+    "SUMMARY": {
+      "EN": [
+        "What a race here in Labuan!"
+      ],
+      "BM": [
+        "Sungguh hebat perlumbaan di Labuan!"
+      ]
+    },
+    "PLAYER_INTRODUCTION": {
+      "EN": [
+        "Introducing {player}, representing {representation}."
+      ],
+      "BM": [
+        "Memperkenalkan {player}, mewakili {representation}."
+      ]
+    },
+    "PLAYER_ID": {
+      "EN": [
+        "Kayak number {kayak_number}, {player}, is ready."
+      ],
+      "BM": [
+        "Kayak nombor {kayak_number}, {player}, sudah bersedia."
+      ]
+    },
+    "PLAYER_ACCELERATION": {
+      "EN": [
+        "{player} is picking up speed. Look at {possessive} paddling rhythm!"
+      ],
+      "BM": [
+        "{player} semakin memecut. Lihat rentak kayuhan beliau!"
+      ]
+    },
+    "PLAYER_OVERTAKE_IDENTITY": {
+      "EN": [
+        "What a move from {player}! {subject_capitalized} is moving up the field!"
+      ],
+      "BM": [
+        "Pintasan hebat daripada {player}! Kini beliau semakin memperbaiki kedudukan!"
+      ]
+    },
+    "PLAYER_WINNER_REPRESENTATION": {
+      "EN": [
+        "And we have a winner! {player}, representing {representation}, takes the victory!"
+      ],
+      "BM": [
+        "Dan inilah juara kita! {player}, mewakili {representation}, meraih kemenangan!"
+      ]
+    },
+    "COUNTDOWN": {
+      "EN": [
+        "The race begins in {seconds} seconds."
+      ],
+      "BM": [
+        "Perlumbaan bermula dalam {seconds} saat."
+      ]
+    },
+    "LEADER_CHANGED": {
+      "EN": [
+        "We have a new leader! {player} moves into first place!"
+      ],
+      "BM": [
+        "Pendahulu baharu! {player} kini di tempat pertama!"
+      ]
+    },
+    "CLOSE_BATTLE": {
+      "EN": [
+        "Just {gap} metres separate the paddlers!"
+      ],
+      "BM": [
+        "Hanya {gap} meter memisahkan para pengayuh!"
+      ]
+    },
+    "HALFWAY": {
+      "EN": [
+        "We have reached the halfway point."
+      ],
+      "BM": [
+        "Perlumbaan sudah mencapai separuh jarak."
+      ]
+    },
+    "DISTANCE_REMAINING": {
+      "EN": [
+        "Only {distance} metres remaining!"
+      ],
+      "BM": [
+        "Hanya {distance} meter lagi!"
+      ]
+    },
+    "SPEED_RECORD": {
+      "EN": [
+        "A new personal speed record for {player}: {speed} kilometres per hour!"
+      ],
+      "BM": [
+        "Rekod kelajuan peribadi baharu untuk {player}: {speed} kilometer sejam!"
+      ]
+    },
+    "FINISH": {
+      "EN": [
+        "{player} crosses the finish line!"
+      ],
+      "BM": [
+        "{player} melepasi garisan penamat!"
+      ]
+    },
+    "WEATHER": {
+      "EN": [
+        "Today's race conditions: {weather}."
+      ],
+      "BM": [
+        "Keadaan cuaca perlumbaan: {weather}."
+      ]
+    },
+    "LOCATION_PASS": {
+      "EN": [
+        "The paddlers are passing {location}."
+      ],
+      "BM": [
+        "Para pengayuh sedang melepasi {location}."
+      ]
+    },
+    "LOCATION_VISIBLE": {
+      "EN": [
+        "Here we can see {location}."
+      ],
+      "BM": [
+        "Di sini kita dapat melihat {location}."
+      ]
+    },
+    "SPEED_RECOVERY": {
+      "EN": [
+        "{player} is picking up speed again."
+      ],
+      "BM": [
+        "{player} kembali memecut."
+      ]
+    },
+    "EXTENDING_LEAD": {
+      "EN": [
+        "{player} is extending the lead."
+      ],
+      "BM": [
+        "{player} semakin melebarkan kelebihan."
+      ]
+    },
+    "CLOSING_GAP": {
+      "EN": [
+        "{player} is closing the gap."
+      ],
+      "BM": [
+        "{player} semakin merapatkan jurang."
+      ]
+    },
+    "PHOTO_FINISH": {
+      "EN": [
+        "An incredibly close finish! We await the official result."
+      ],
+      "BM": [
+        "Penamat yang amat sengit! Kita menantikan keputusan rasmi."
+      ]
+    }
+  },
+  "voiceIntelligence": {
+    "selection": "shuffle without immediate repeat per event and language",
+    "intensityLevels": [
+      "CALM",
+      "NORMAL",
+      "BUILDUP",
+      "HIGH_ENERGY",
+      "MAXIMUM_EXCITEMENT"
+    ],
+    "requireAuthoritativeEvents": true,
+    "neverInferFatigueOrWeather": true
   }
 }
