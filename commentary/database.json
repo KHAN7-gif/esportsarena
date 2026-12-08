@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "defaultLanguage": "EN",
   "supportedLanguages": {
     "EN": "en-GB",
@@ -436,6 +436,66 @@
     "CHOPPY_WATER": {
       "EN": "Choppy water is testing the paddlers.",
       "BM": "Air berombak mencabar para pengayuh."
+    },
+    "CURRENT_SPEED": {
+      "EN": "{player} is travelling at {speed} kilometres per hour.",
+      "BM": "Kelajuan semasa {player} ialah {speed} kilometer sejam."
+    },
+    "STROKE_RATE": {
+      "EN": "{player} is recording {stroke_rate} strokes per minute.",
+      "BM": "{player} mencatat {stroke_rate} kayuhan seminit."
+    },
+    "STROKE_RATE_RISING": {
+      "EN": "The stroke rate is rising for {player}, now at {stroke_rate} per minute.",
+      "BM": "Kadar kayuhan {player} meningkat kepada {stroke_rate} seminit."
+    },
+    "CURRENT_RANK": {
+      "EN": "{player} is currently in position {rank}.",
+      "BM": "{player} kini berada di kedudukan {rank}."
+    },
+    "POSITIONS_GAINED": {
+      "EN": "{player} has gained {positions} positions!",
+      "BM": "{player} berjaya naik {positions} kedudukan!"
+    },
+    "GAP_TO_LEADER": {
+      "EN": "{player} is {gap} metres behind the leader.",
+      "BM": "{player} berada {gap} meter di belakang pendahulu."
+    },
+    "LEAD_MARGIN": {
+      "EN": "{player} leads by {gap} metres.",
+      "BM": "{player} mendahului dengan kelebihan {gap} meter."
+    },
+    "PLAYER_REMAINING": {
+      "EN": "{player} has {distance} metres left to race.",
+      "BM": "{player} mempunyai baki {distance} meter."
+    },
+    "AVERAGE_SPEED": {
+      "EN": "{player} has averaged {average_speed} kilometres per hour so far.",
+      "BM": "Purata kelajuan {player} setakat ini ialah {average_speed} kilometer sejam."
+    },
+    "SPLIT_TIME": {
+      "EN": "{player} records a split time of {split_time} seconds.",
+      "BM": "{player} mencatat masa pecahan {split_time} saat."
+    },
+    "FINISH_TIME": {
+      "EN": "{player} finishes in {finish_time} seconds.",
+      "BM": "{player} menamatkan perlumbaan dalam {finish_time} saat."
+    },
+    "SPEED_ADVANTAGE": {
+      "EN": "{player} is moving {speed_delta} kilometres per hour faster than {opponent}.",
+      "BM": "{player} bergerak {speed_delta} kilometer sejam lebih pantas daripada {opponent}."
+    },
+    "CONSISTENT_PACE": {
+      "EN": "{player} is holding a steady pace around {speed} kilometres per hour.",
+      "BM": "{player} mengekalkan kelajuan sekitar {speed} kilometer sejam."
+    },
+    "PLAYER_PROGRESS": {
+      "EN": "{player} has completed {progress} percent of the course.",
+      "BM": "{player} telah melengkapkan {progress} peratus laluan."
+    },
+    "TOP_SPEED_COMPARISON": {
+      "EN": "The highest measured speed for {player} is {speed} kilometres per hour.",
+      "BM": "Kelajuan tertinggi yang dicatat oleh {player} ialah {speed} kilometer sejam."
     }
   },
   "countries": [
@@ -2443,6 +2503,171 @@
         "Terlalu rapat untuk dipastikan! Kita menantikan keputusan rasmi.",
         "Penamat sengit, pengesahan rasmi masih ditunggu."
       ]
+    },
+    "CURRENT_SPEED": {
+      "EN": [
+        "{player} is travelling at {speed} kilometres per hour.",
+        "The current speed for {player} is {speed} kilometres per hour."
+      ],
+      "BM": [
+        "Kelajuan semasa {player} ialah {speed} kilometer sejam.",
+        "{player} sedang bergerak pada kelajuan {speed} kilometer sejam."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "STROKE_RATE": {
+      "EN": [
+        "{player} is recording {stroke_rate} strokes per minute.",
+        "The stroke rate for {player} is {stroke_rate} per minute."
+      ],
+      "BM": [
+        "{player} mencatat {stroke_rate} kayuhan seminit.",
+        "Kadar kayuhan {player} ialah {stroke_rate} seminit."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "STROKE_RATE_RISING": {
+      "EN": [
+        "The stroke rate is rising for {player}, now at {stroke_rate} per minute.",
+        "{player} has increased the stroke rate to {stroke_rate} per minute."
+      ],
+      "BM": [
+        "Kadar kayuhan {player} meningkat kepada {stroke_rate} seminit.",
+        "{player} meningkatkan kadar kayuhan kepada {stroke_rate} seminit."
+      ],
+      "style": "BUILDUP"
+    },
+    "CURRENT_RANK": {
+      "EN": [
+        "{player} is currently in position {rank}.",
+        "Position {rank} at the moment for {player}."
+      ],
+      "BM": [
+        "{player} kini berada di kedudukan {rank}.",
+        "Kedudukan semasa {player} ialah {rank}."
+      ],
+      "style": "NORMAL"
+    },
+    "POSITIONS_GAINED": {
+      "EN": [
+        "{player} has gained {positions} positions!",
+        "A gain of {positions} places for {player}!"
+      ],
+      "BM": [
+        "{player} berjaya naik {positions} kedudukan!",
+        "Peningkatan {positions} kedudukan untuk {player}!"
+      ],
+      "style": "EXCITED"
+    },
+    "GAP_TO_LEADER": {
+      "EN": [
+        "{player} is {gap} metres behind the leader.",
+        "The gap to first place for {player} is {gap} metres."
+      ],
+      "BM": [
+        "{player} berada {gap} meter di belakang pendahulu.",
+        "Jurang {player} dengan pendahulu ialah {gap} meter."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "LEAD_MARGIN": {
+      "EN": [
+        "{player} leads by {gap} metres.",
+        "A lead of {gap} metres for {player}."
+      ],
+      "BM": [
+        "{player} mendahului dengan kelebihan {gap} meter.",
+        "Kelebihan {player} kini {gap} meter."
+      ],
+      "style": "BUILDUP"
+    },
+    "PLAYER_REMAINING": {
+      "EN": [
+        "{player} has {distance} metres left to race.",
+        "Just {distance} metres remaining for {player}."
+      ],
+      "BM": [
+        "{player} mempunyai baki {distance} meter.",
+        "Hanya {distance} meter lagi untuk {player}."
+      ],
+      "style": "BUILDUP"
+    },
+    "AVERAGE_SPEED": {
+      "EN": [
+        "{player} has averaged {average_speed} kilometres per hour so far.",
+        "An average speed of {average_speed} kilometres per hour for {player}."
+      ],
+      "BM": [
+        "Purata kelajuan {player} setakat ini ialah {average_speed} kilometer sejam.",
+        "{player} mencatat purata {average_speed} kilometer sejam."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "SPLIT_TIME": {
+      "EN": [
+        "{player} records a split time of {split_time} seconds.",
+        "The latest split for {player} is {split_time} seconds."
+      ],
+      "BM": [
+        "{player} mencatat masa pecahan {split_time} saat.",
+        "Masa pecahan terkini {player} ialah {split_time} saat."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "FINISH_TIME": {
+      "EN": [
+        "{player} finishes in {finish_time} seconds.",
+        "A confirmed finishing time of {finish_time} seconds for {player}."
+      ],
+      "BM": [
+        "{player} menamatkan perlumbaan dalam {finish_time} saat.",
+        "Masa penamat rasmi {player} ialah {finish_time} saat."
+      ],
+      "style": "NORMAL"
+    },
+    "SPEED_ADVANTAGE": {
+      "EN": [
+        "{player} is moving {speed_delta} kilometres per hour faster than {opponent}.",
+        "A speed advantage of {speed_delta} kilometres per hour for {player} over {opponent}."
+      ],
+      "BM": [
+        "{player} bergerak {speed_delta} kilometer sejam lebih pantas daripada {opponent}.",
+        "Kelebihan kelajuan {player} berbanding {opponent} ialah {speed_delta} kilometer sejam."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "CONSISTENT_PACE": {
+      "EN": [
+        "{player} is holding a steady pace around {speed} kilometres per hour.",
+        "A consistent speed near {speed} kilometres per hour from {player}."
+      ],
+      "BM": [
+        "{player} mengekalkan kelajuan sekitar {speed} kilometer sejam.",
+        "Kelajuan {player} konsisten sekitar {speed} kilometer sejam."
+      ],
+      "style": "ANALYTICAL"
+    },
+    "PLAYER_PROGRESS": {
+      "EN": [
+        "{player} has completed {progress} percent of the course.",
+        "Course progress for {player} is now {progress} percent."
+      ],
+      "BM": [
+        "{player} telah melengkapkan {progress} peratus laluan.",
+        "Kemajuan perlumbaan {player} kini {progress} peratus."
+      ],
+      "style": "NORMAL"
+    },
+    "TOP_SPEED_COMPARISON": {
+      "EN": [
+        "The highest measured speed for {player} is {speed} kilometres per hour.",
+        "{player}'s recorded top speed stands at {speed} kilometres per hour."
+      ],
+      "BM": [
+        "Kelajuan tertinggi yang dicatat oleh {player} ialah {speed} kilometer sejam.",
+        "Rekod kelajuan tertinggi {player} ialah {speed} kilometer sejam."
+      ],
+      "style": "ANALYTICAL"
     }
   },
   "voiceIntelligence": {
@@ -3226,5 +3451,140 @@
     "cooldownSeconds": 60,
     "neverAssumeOnCourse": true,
     "coordinatesStatus": "unverified"
+  },
+  "performancePolicy": {
+    "requireMeasuredData": true,
+    "requireOfficialFinish": true,
+    "neverInferFatigue": true,
+    "neverInferIntent": true,
+    "units": {
+      "speed": "km/h",
+      "distance": "m",
+      "stroke_rate": "strokes/min",
+      "time": "s"
+    },
+    "events": {
+      "CURRENT_SPEED": {
+        "metric": "speed",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "speed"
+        ]
+      },
+      "STROKE_RATE": {
+        "metric": "stroke_rate",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "stroke_rate"
+        ]
+      },
+      "STROKE_RATE_RISING": {
+        "metric": "stroke_rate",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "stroke_rate"
+        ]
+      },
+      "CURRENT_RANK": {
+        "metric": "rank",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "rank"
+        ]
+      },
+      "POSITIONS_GAINED": {
+        "metric": "positions",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "positions"
+        ]
+      },
+      "GAP_TO_LEADER": {
+        "metric": "gap",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "gap"
+        ]
+      },
+      "LEAD_MARGIN": {
+        "metric": "gap",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "gap"
+        ]
+      },
+      "PLAYER_REMAINING": {
+        "metric": "distance",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "distance"
+        ]
+      },
+      "AVERAGE_SPEED": {
+        "metric": "average_speed",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "average_speed"
+        ]
+      },
+      "SPLIT_TIME": {
+        "metric": "split_time",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "split_time"
+        ]
+      },
+      "FINISH_TIME": {
+        "metric": "finish_time",
+        "requireConfirmed": true,
+        "requiredFields": [
+          "player",
+          "finish_time"
+        ]
+      },
+      "SPEED_ADVANTAGE": {
+        "metric": "speed_delta",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "speed_delta",
+          "opponent"
+        ]
+      },
+      "CONSISTENT_PACE": {
+        "metric": "speed",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "speed"
+        ]
+      },
+      "PLAYER_PROGRESS": {
+        "metric": "progress",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "progress"
+        ]
+      },
+      "TOP_SPEED_COMPARISON": {
+        "metric": "speed",
+        "requireConfirmed": false,
+        "requiredFields": [
+          "player",
+          "speed"
+        ]
+      }
+    }
   }
 }
