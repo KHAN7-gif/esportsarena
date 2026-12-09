@@ -1,4 +1,4 @@
-# MDE eSPORTS ARENA
+# MDE eGAMES ARENA
 
 Arena permainan sukan digital berbilang pemain yang berfokus pada aktiviti dan lokasi di Wilayah Persekutuan Labuan.
 
