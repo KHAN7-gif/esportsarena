@@ -7,6 +7,11 @@
 <meta name="description" content="Kayak Arena, perlumbaan kayak digital Labuan secara berbilang pemain.">
 <meta name="theme-color" content="#071b25">
 <title>Kayak Arena</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kayak Arena">
+<link rel="manifest" href="./arena.webmanifest?v=293">
+<link rel="apple-touch-icon" sizes="180x180" href="./app-icons/arena-180.png?v=293">
 <link rel="icon" href="kayak-mark.svg?v=285" type="image/svg+xml">
 <style>
 :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#071b25;color:#e1f0f3}
@@ -15,11 +20,11 @@ iframe{display:block;width:100%;height:100vh;height:100dvh;border:0;background:#
 </style>
 </head>
 <body>
-<iframe title="Kayak Arena" id="game" src="https://mde-egames-arena.apengtakahashi.chatgpt.site/pages-play?v=292" allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"></iframe>
+<iframe title="Kayak Arena" id="game" src="https://mde-egames-arena.apengtakahashi.chatgpt.site/pages-play?v=293" allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"></iframe>
 <script>
 const host='https://mde-egames-arena.apengtakahashi.chatgpt.site';
 const source=new URL(location.href);
-const race=new URL('/pages-play?v=292',host);
+const race=new URL('/pages-play?v=293',host);
 for(const key of ['join','name','observe','camera']){
  const value=source.searchParams.get(key);
  if(value)race.searchParams.set(key,value);
