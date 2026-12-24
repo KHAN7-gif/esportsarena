@@ -1,8 +1,8 @@
-# MDE eGAMES ARENA
+# eKayak Arena
 
 Arena permainan sukan digital berbilang pemain yang berfokus pada aktiviti dan lokasi di Wilayah Persekutuan Labuan.
 
-**[Main di GitHub Pages](https://khan7-gif.github.io/esportsarena/)** · **[Buka aplikasi utama](https://labuan-dragon-dash-regatta.apengtakahashi.chatgpt.site/)**
+**[Main di GitHub Pages](https://khan7-gif.github.io/esportsarena/)** · **[Buka aplikasi utama](https://mde-egames-arena.apengtakahashi.chatgpt.site/)**
 
 ## Permainan tersedia: eKAYAK RACE
 
